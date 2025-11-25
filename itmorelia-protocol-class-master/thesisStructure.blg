@@ -1,0 +1,95 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: thesisStructure.aux
+A level-1 auxiliary file: FrontBackMatter/TitlepageMC.aux
+A level-1 auxiliary file: FrontBackMatter/Titleback.aux
+A level-1 auxiliary file: FrontBackMatter/Dedication.aux
+A level-1 auxiliary file: FrontBackMatter/Foreword.aux
+A level-1 auxiliary file: FrontBackMatter/Abstract.aux
+A level-1 auxiliary file: FrontBackMatter/Resumen.aux
+A level-1 auxiliary file: FrontBackMatter/Glossary.aux
+A level-1 auxiliary file: FrontBackMatter/Contents.aux
+A level-1 auxiliary file: Chapters/Chapter01.aux
+A level-1 auxiliary file: Chapters/Chapter02.aux
+A level-1 auxiliary file: Chapters/Chapter03.aux
+A level-1 auxiliary file: Chapters/Chapter04.aux
+A level-1 auxiliary file: Chapters/Chapter05.aux
+A level-1 auxiliary file: Chapters/Chapter0A.aux
+A level-1 auxiliary file: FrontBackMatter/Bibliography.aux
+The style file: IEEEtran.bst
+A level-1 auxiliary file: FrontBackMatter/Colophon.aux
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: Reference.bib
+I was expecting a `,' or a `}'---line 1889 of file Reference.bib
+ :  
+ :  title = {Aspectos críticos del empleo en salud de modelos estadísticos de clasificación},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+Warning--empty journal in gt3x
+Warning--empty year in gt3x
+Warning--empty author in biomarkers4
+Warning--empty year in ipaq2
+Warning--empty journal in exMMSE
+Warning--empty year in exMMSE
+Warning--empty author in HisClin1
+Warning--empty journal in PA2
+Warning--empty year in PA2
+Warning--empty journal in omsart
+Warning--empty year in omsart
+Warning--empty journal in moroWearable
+Warning--empty year in moroWearable
+Warning--empty author in EST
+Warning--empty title in EST
+Warning--empty journal in EST
+Warning--empty year in EST
+
+Done.
+You've used 99 entries,
+            4087 wiz_defined-function locations,
+            1396 strings with 27652 characters,
+and the built_in function-call counts, 50365 in all, are:
+= -- 3987
+> -- 918
+< -- 247
++ -- 506
+- -- 170
+* -- 2566
+:= -- 8211
+add.period$ -- 192
+call.type$ -- 99
+change.case$ -- 116
+chr.to.int$ -- 486
+cite$ -- 116
+duplicate$ -- 3976
+empty$ -- 4237
+format.name$ -- 203
+if$ -- 11304
+int.to.chr$ -- 0
+int.to.str$ -- 99
+missing$ -- 786
+newline$ -- 494
+num.names$ -- 56
+pop$ -- 2155
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 3733
+stack$ -- 0
+substring$ -- 1335
+swap$ -- 2888
+text.length$ -- 85
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 99
+warning$ -- 17
+while$ -- 149
+width$ -- 101
+write$ -- 1026
+(There was 1 error message)

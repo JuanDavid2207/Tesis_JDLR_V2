@@ -1,0 +1,75 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Acelerómetro GT3X+}}{5}{figure.1.1}%
+\contentsline {figure}{\numberline {1.2}{\ignorespaces Metodología del proyecto}}{9}{figure.1.2}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Principales causas de mortalidad en México en 2019}}{11}{figure.2.1}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Biomarcador digital}}{15}{figure.2.2}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Algunos Smart-Watch de la marca Apple}}{20}{figure.2.3}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces ResearchKit}}{21}{figure.2.4}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces HealthKit}}{22}{figure.2.5}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces Google Firebase}}{23}{figure.2.6}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces Clasificador}}{24}{figure.2.7}%
+\contentsline {figure}{\numberline {2.8}{\ignorespaces Arquitectura típica de una red neuronal}}{26}{figure.2.8}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Metodología del proyecto}}{28}{figure.3.1}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Logo de la aplicación}}{29}{figure.3.2}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Registro e inicio de sesión}}{30}{figure.3.3}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Asignación de identificadores}}{30}{figure.3.4}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Menú de inicio}}{31}{figure.3.5}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Consentimiento}}{32}{figure.3.6}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Resultado del Consentimiento PDF}}{33}{figure.3.7}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Historia Clinica}}{33}{figure.3.8}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Test IPAQ y MMSE}}{34}{figure.3.9}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Serie de actividades}}{35}{figure.3.10}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces Pantalla principal de inicio de actividades}}{36}{figure.3.11}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Vistas generadas por ResearchKit}}{37}{figure.3.12}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Visualización de aplicaciones}}{37}{figure.3.13}%
+\contentsline {figure}{\numberline {3.14}{\ignorespaces Ejemplos de preguntas en Historia Clínica}}{38}{figure.3.14}%
+\contentsline {figure}{\numberline {3.15}{\ignorespaces IPAQ desde iPhone}}{39}{figure.3.15}%
+\contentsline {figure}{\numberline {3.16}{\ignorespaces MMSE desde iPhone}}{40}{figure.3.16}%
+\contentsline {figure}{\numberline {3.17}{\ignorespaces Muestra de datos y tiempo}}{41}{figure.3.17}%
+\contentsline {figure}{\numberline {3.18}{\ignorespaces Participante X realizando Reposo}}{42}{figure.3.18}%
+\contentsline {figure}{\numberline {3.19}{\ignorespaces Participante X subiendo y bajando escaleras}}{42}{figure.3.19}%
+\contentsline {figure}{\numberline {3.20}{\ignorespaces Participante X realizando Jumping Jacks}}{43}{figure.3.20}%
+\contentsline {figure}{\numberline {3.21}{\ignorespaces Participante X realizando Juggings}}{43}{figure.3.21}%
+\contentsline {figure}{\numberline {3.22}{\ignorespaces Firestore Database}}{44}{figure.3.22}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Matriz de Correlación}}{53}{figure.4.1}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Matriz de Confusión Red Neuronal Personalizada - 2 clases}}{55}{figure.4.2}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Matriz de Confusión Perceptrón Multicapa - 2 clases}}{56}{figure.4.3}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Matriz de Confusión Red Neuronal Keras - 2 clases}}{56}{figure.4.4}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Matriz de Confusión Regresión Logistica - 2 clases}}{56}{figure.4.5}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Matriz de Confusión Random Forest - 2 clases}}{57}{figure.4.6}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Matriz de Confusión K-Vecinos Cercanos - 2 clases}}{57}{figure.4.7}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Comparación de Precisión(\%) en todos los modelos - 2 Clases}}{58}{figure.4.8}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Matriz de Confusión Red Neuronal Personalizada - 3 clases}}{58}{figure.4.9}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Matriz de Confusión Perceptrón Multicapa - 3 clases}}{59}{figure.4.10}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Matriz de Confusión Red Neuronal Keras - 3 clases}}{59}{figure.4.11}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Matriz de Confusión Regresión Logistica - 3 clases}}{59}{figure.4.12}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Matriz de Confusión Random Forest - 3 clases}}{60}{figure.4.13}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Matriz de Confusión K-Vecinos Cercanos - 3 clases}}{60}{figure.4.14}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Comparación de Precisión(\%) en todos los modelos - 3 Clases}}{61}{figure.4.15}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Matriz de Confusión Red Neuronal Personalizada - 4 clases}}{61}{figure.4.16}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Matriz de Confusión Perceptrón Multicapa - 4 clases}}{62}{figure.4.17}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces Matriz de Confusión Red Neuronal Keras - 4 clases}}{62}{figure.4.18}%
+\contentsline {figure}{\numberline {4.19}{\ignorespaces Matriz de Confusión Regresión Logística - 4 clases}}{62}{figure.4.19}%
+\contentsline {figure}{\numberline {4.20}{\ignorespaces Matriz de Confusión Random Forest - 4 clases}}{63}{figure.4.20}%
+\contentsline {figure}{\numberline {4.21}{\ignorespaces Matriz de Confusión K-Vecinos Cercanos - 4 clases}}{63}{figure.4.21}%
+\contentsline {figure}{\numberline {4.22}{\ignorespaces Comparación de Precisión(\%) en todos los modelos - 4 clases}}{64}{figure.4.22}%
+\contentsline {figure}{\numberline {4.23}{\ignorespaces Matriz de Confusión Red Neuronal Personalizada - 5 clases}}{64}{figure.4.23}%
+\contentsline {figure}{\numberline {4.24}{\ignorespaces Matriz de Confusión Perceptrón Multicapa - 5 clases}}{65}{figure.4.24}%
+\contentsline {figure}{\numberline {4.25}{\ignorespaces Matriz de Confusión Red Neuronal Keras - 5 clases}}{65}{figure.4.25}%
+\contentsline {figure}{\numberline {4.26}{\ignorespaces Matriz de Confusión Regresión Logística - 5 clases}}{65}{figure.4.26}%
+\contentsline {figure}{\numberline {4.27}{\ignorespaces Matriz de Confusión Random Forest - 5 clases}}{66}{figure.4.27}%
+\contentsline {figure}{\numberline {4.28}{\ignorespaces Matriz de Confusión K-Vecinos Cercanos - 5 clases}}{66}{figure.4.28}%
+\contentsline {figure}{\numberline {4.29}{\ignorespaces Comparación de Precisión(\%) en todos los modelos - 5 clases}}{67}{figure.4.29}%
+\contentsline {figure}{\numberline {4.30}{\ignorespaces Matriz de Confusión Red Neuronal Personalizada - 6 clases}}{67}{figure.4.30}%
+\contentsline {figure}{\numberline {4.31}{\ignorespaces Matriz de Confusión Perceptrón Multicapa - 6 clases}}{68}{figure.4.31}%
+\contentsline {figure}{\numberline {4.32}{\ignorespaces Matriz de Confusión Red Neuronal Keras - 6 clases}}{68}{figure.4.32}%
+\contentsline {figure}{\numberline {4.33}{\ignorespaces Matriz de Confusión Regresión Logística - 6 clases}}{68}{figure.4.33}%
+\contentsline {figure}{\numberline {4.34}{\ignorespaces Matriz de Confusión Random Forest - 6 clases}}{69}{figure.4.34}%
+\contentsline {figure}{\numberline {4.35}{\ignorespaces Matriz de Confusión K-Vecinos Cercanos - 6 clases}}{69}{figure.4.35}%
+\contentsline {figure}{\numberline {4.36}{\ignorespaces Comparación de Precisión(\%) en todos los modelos - 6 clases}}{70}{figure.4.36}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }

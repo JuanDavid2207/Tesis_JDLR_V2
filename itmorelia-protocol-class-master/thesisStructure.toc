@@ -1,0 +1,75 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Prólogo}{\es@scroman {vi}}{chapter*.2}%
+\contentsline {chapter}{Abstract}{\es@scroman {vii}}{chapter*.3}%
+\contentsline {chapter}{Resumen}{\es@scroman {viii}}{chapter*.4}%
+\contentsline {chapter}{Glosario}{\es@scroman {ix}}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Estado del arte}{3}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Planteamiento del problema}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Solución propuesta}{7}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Hipótesis}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Objetivos}{8}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Objetivo general}{8}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Objetivos específicos}{8}{subsection.1.5.2}%
+\contentsline {section}{\numberline {1.6}Metodología}{8}{section.1.6}%
+\contentsline {chapter}{\numberline {2}Marco Teórico}{10}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Problemática en la Salud}{11}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Sedentarismo}{11}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Deterioro Cognitivo}{12}{subsection.2.1.2}%
+\contentsline {subsubsection}{Tipos de deterioro cognitivo}{13}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Variables de Estudio e Instrumentos de Evaluación}{13}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Biomarcadores}{14}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Biomarcadores digitales}{14}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}International Physical Activity Questionaire (IPAQ)}{15}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Mini Mental State Examination (MMSE)}{16}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Historia Clínica}{17}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Consentimiento Informado}{17}{subsection.2.2.6}%
+\contentsline {subsection}{\numberline {2.2.7}Actividades Físicas}{18}{subsection.2.2.7}%
+\contentsline {section}{\numberline {2.3}Tecnologías para la Recolección y Almacenamiento}{19}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Reloj Inteligente: Apple Watch}{20}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}ResearchKit}{21}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}HealthKit}{22}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Google Firebase}{23}{subsection.2.3.4}%
+\contentsline {section}{\numberline {2.4}Procesamiento de Datos y Modelos de clasificación}{24}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Clasificadores}{24}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Redes Neuronales}{26}{subsection.2.4.2}%
+\contentsline {chapter}{\numberline {3}Desarrollo}{28}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Desarrollar Aplicación}{29}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Registro e Inicio de sesión}{29}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Consentimiento}{31}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Historia Clínica}{33}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Tests}{34}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {3.1.5}Actividades}{34}{subsection.3.1.5}%
+\contentsline {section}{\numberline {3.2}Integrar recursos de Apple}{36}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Descargar en iPhone y Apple Watch}{37}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Hacer Tests y Formularios}{38}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Hacer las actividades}{40}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Subir a la Base de datos}{43}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Diseñar Modelo de Clasificación}{44}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Clasificar por Actividades}{45}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Resultados}{46}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Resultados Historia Clínica}{46}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Tablas de Promedios y Porcentajes de la Muestra}{47}{subsection.4.1.1}%
+\contentsline {subsubsection}{Genero y Edad}{47}{subsection.4.1.1}%
+\contentsline {subsubsection}{Edad}{47}{table.4.1}%
+\contentsline {subsubsection}{Peso, Estatura e IMC}{48}{table.4.2}%
+\contentsline {subsubsection}{Actividad Física Realizada}{48}{table.4.3}%
+\contentsline {subsubsection}{Patologías Personales}{48}{table.4.4}%
+\contentsline {section}{\numberline {4.2}Resultados IPAQ}{49}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Resultados MMSE}{50}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Análisis Estadístico de los Datos de los Biomarcadores}{52}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Estadística Descriptiva}{52}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Correlación de los datos de los Biomarcadores}{53}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Clasificación por Actividades Físicas}{54}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Clasificadores para 2 clases}{55}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Clasificadores para 3 clases}{58}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Clasificadores para 4 clases}{61}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}Clasificadores para 5 clases}{64}{subsection.4.5.4}%
+\contentsline {subsection}{\numberline {4.5.5}Clasificadores para 6 clases}{67}{subsection.4.5.5}%
+\contentsline {chapter}{\numberline {5}Conclusiones}{71}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Trabajo futuro}{72}{section.5.1}%
+\contentsline {chapter}{\numberline {A}Anexo o Apéndice}{73}{appendix.Alph1}%
+\contentsline {section}{\numberline {A.1}Cuestionario IPAQ}{74}{section.Alph1.1}%
+\contentsline {section}{\numberline {A.2}Examen MMSE}{76}{section.Alph1.2}%
+\contentsline {section}{\numberline {A.3}Historia Clínica}{77}{section.Alph1.3}%
+\contentsline {section}{\numberline {A.4}Códigos Implementados}{79}{section.Alph1.4}%

@@ -1,0 +1,356 @@
+%!TeX root=../thesisStructure.tex
+% Chapter 1
+\chapter{Desarrollo} % Chapter title
+\label{ch:desarrollo} 
+
+En este capítulo se presenta en detalle el proceso de desarrollo e implementación del sistema de software diseñado para la recolección de datos biométricos. El propósito fundamental de este sistema fue obtener un conjunto de datos robusto y de alta calidad para el entrenamiento y la validación de modelos de aprendizaje automático, orientados a la clasificación de la actividad física. El flujo de trabajo completo, desde el desarrollo inicial hasta el análisis de datos, se ilustra en el diagrama de la Figura \ref{fig:metodologia2}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\textwidth]{Metodology.png}
+	\caption{Metodología del proyecto}
+	\label{fig:metodologia2}
+\end{figure}
+
+\section{Desarrollar Aplicación}  
+
+La primera etapa del proyecto consistió en el desarrollo de un sistema de software compuesto por dos aplicaciones: una principal para iPhone y una complementaria para Apple Watch. Ambas aplicaciones fueron programadas de forma nativa utilizando el lenguaje Swift y el entorno de desarrollo integrado (IDE) Xcode, las herramientas estándar provistas por Apple para la creación de software. Se puso especial énfasis en el diseño de interfaces gráficas de usuario (UI) que fueran simples, intuitivas y que facilitaran al usuario la navegación entre las distintas pantallas y tareas requeridas por el estudio.
+
+En la Figura~\ref{fig:logo} se muestra el logo diseñado para la aplicación, concebido con fines ilustrativos y para crear un elemento visual que le diera identidad al proyecto.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=5cm]{LG.PNG}
+	\caption{Logo de la aplicación}
+	\label{fig:logo}
+\end{figure}
+
+Para que los usuarios pudieran participar activamente en la investigación, debían completar los diferentes formularios, tests y actividades físicas presentados en la aplicación. La arquitectura de la aplicación se organizó en las siguientes secciones funcionales:
+
+
+\subsection{Registro e Inicio de sesión}
+Para la gestión de usuarios, se utilizó el servicio en la nube Firebase Authentication, una solución robusta que permite integrar diversos proveedores de identidad. Para este proyecto, se configuró y activó el inicio de sesión mediante correo electrónico y contraseña, así como la autenticación a través de cuentas de Google, ofreciendo flexibilidad a los participantes.
+
+En la Figura \ref{fig:login} se pueden observar las tres pantallas iniciales que el usuario debe atravesar para comenzar su participación en el estudio.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7cm]{login.png}
+	\caption{Registro e inicio de sesión}
+	\label{fig:login}
+\end{figure}
+
+El primer paso para un nuevo participante es realizar su registro directamente en la aplicación. Este proceso se vincula de forma automática con Firebase, el cual asigna un Identificador Único de Usuario (UID). Este UID es una cadena alfanumérica que permite crear un espacio exclusivo y seguro en la base de datos para cada usuario, garantizando que toda la información recolectada esté correctamente asociada a un solo participante.
+
+El propósito principal del UID es garantizar el anonimato de los participantes. Durante todo el procesamiento y análisis de los datos, este identificador es la única referencia utilizada para distinguir entre usuarios, desvinculando la información de salud de sus datos personales como el correo electrónico. En la Figura \ref{fig:UID} se observa la consola de Firebase, donde se muestra cómo los participantes son vinculados a un UID.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=12cm]{UID.png}
+	\caption{Asignación de identificadores}
+	\label{fig:UID}
+\end{figure}
+
+Una vez verificada su cuenta, el usuario accede al menú principal de la aplicación, donde se visualizan las secciones del estudio. Es de suma importancia que los usuarios completen todas las secciones, ya que la integridad y completitud del conjunto de datos son cruciales para el posterior entrenamiento y validación de los modelos de clasificación. El menú principal, mostrado en la Figura \ref{fig:menu}, se divide en cuatro secciones clave.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7cm]{menu3.png}
+	\caption{Menú de inicio}
+	\label{fig:menu}
+\end{figure}
+
+\noindent \textit{Nota: Los botones de algunas secciones permanecen bloqueados hasta que el usuario complete el consentimiento informado, ya que este es el requisito indispensable para el uso de su información.}
+
+\subsection{Consentimiento}
+
+El consentimiento informado, identificado como "Consentimiento" en la aplicación, es un paso no solo técnico sino también ético indispensable para la participación en el proyecto. Sin la autorización explícita del participante, este no puede continuar en el estudio, y cualquier dato preliminar es descartado. Cada etapa del consentimiento fue diseñada para ser leída con atención, asegurando que el usuario estuviera plenamente informado sobre el uso de sus datos, las políticas de privacidad, el compromiso de tiempo y otros aspectos relevantes. En caso de que un participante no estuviera de acuerdo con alguna de las cláusulas, se le ofreció la posibilidad de retirarse del estudio sin ninguna penalización. La Figura \ref{fig:consent} muestra la pantalla de inicio de este proceso.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=8cm]{consent.png}
+	\caption{Consentimiento}
+	\label{fig:consent}
+\end{figure}
+
+Durante el proceso de consentimiento, la aplicación, utilizando el framework ResearchKit, presenta una secuencia de pantallas que explican en detalle el proyecto. Estas secciones se organizan de la siguiente manera:
+
+\begin{itemize}
+	\item Bienvenida
+	\item Recopilación de datos
+	\item Privacidad
+	\item Uso de datos
+	\item Compromiso de tiempo
+	\item Encuesta del estudio
+	\item Tareas del estudio
+	\item Retiro del estudio
+	\item Revisar y firmar
+\end{itemize}
+
+Al finalizar, el usuario debe aceptar y firmar. El sistema genera automáticamente una copia del documento de consentimiento en formato PDF, que el participante puede descargar y conservar para futuras referencias, como se muestra en la Figura \ref{fig:consee}.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7.3cm]{consee.png}
+	\caption{Resultado del Consentimiento PDF}
+	\label{fig:consee}
+\end{figure}
+
+\subsection{Historia Clínica}
+
+La historia clínica es un formulario diseñado para obtener una visión general del estado de salud del usuario. El participante debe responder a una lista de preguntas divididas en secciones (ficha de identificación, antecedentes patológicos heredofamiliares, antecedentes patológicos personales y antecedentes no patológicos). El objetivo de estos datos es caracterizar demográfica y clínicamente a la muestra de participantes, lo que permite realizar análisis de subgrupos o identificar posibles variables de confusión en fases posteriores del análisis.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7cm]{HistoriaClinica.png}
+	\caption{Historia Clinica}
+	\label{fig:HistoriaClinica}
+\end{figure}
+
+Si bien no existe una estructura universal para las historias clínicas, la utilizada en este proyecto se diseñó a medida para recopilar datos de salud física y mental pertinentes al contexto de la investigación. Se incluyeron preguntas que pudieran servir como variables de control o para contextualizar los resultados del análisis de los biomarcadores.
+
+
+\subsection{Tests}
+
+La siguiente sección corresponde a los tests estandarizados, los cuales se dividen en dos: el Mini-Examen del Estado Mental (MMSE) para la evaluación cognitiva, y el Cuestionario Internacional de Actividad Física (IPAQ) para la evaluación del estado físico.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7cm]{tests.png}
+	\caption{Test IPAQ y MMSE}
+	\label{fig:tests}
+\end{figure}
+
+Se pidió a los participantes que respondieran los cuestionarios con la mayor sinceridad posible, ya que sus respuestas permiten obtener un perfil preliminar de cada individuo. En esta investigación, esta información se utilizó tanto para caracterizar la muestra como para validar el correcto funcionamiento del sistema de recolección de datos subjetivos.
+
+De manera clave, los datos recopilados de estos tests (IPAQ y MMSE) se consolidan como un valioso conjunto de datos etiquetados, lo que significa que en futuras investigaciones podrán servir para entrenar y validar modelos de clasificación enfocados en sedentarismo y deterioro cognitivo, abriendo así una línea directa de análisis que parte del trabajo desarrollado en este estudio.
+
+\subsection{Actividades}
+
+La etapa final de la recolección de datos consistió en la realización de un protocolo de actividades físicas. Cada actividad tuvo una duración aproximada de 10 minutos, tiempo determinado como suficiente para que los sensores del Apple Watch pudieran recolectar un volumen de datos significativo para su posterior envío a Firebase.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=7.5cm]{activities.png}
+	\caption{Serie de actividades}
+	\label{fig:activities2}
+\end{figure}
+
+Como se observa en la Figura \ref{fig:activities2}, se propusieron seis actividades distintas, las cuales debían llevarse a cabo en diferentes momentos para evitar que la fatiga del participante pudiera sesgar los datos biométricos. Las actividades, diseñadas para cubrir un espectro de intensidades, fueron:
+
+Las actividades fueron:
+
+\begin{itemize}
+	\item Reposo
+	\item Estiramientos
+	\item Caminata
+	\item Subir y bajar Escaleras
+	\item Jumping Jacks
+	\item Joggings
+\end{itemize}
+
+Para esta fase fue indispensable el uso de un Apple Watch, que funcionó como el dispositivo recolector de datos. Para ello, se desarrolló una aplicación complementaria en watchOS, cuya única función era permitir al usuario iniciar y detener la captura de datos de los sensores de manera sincronizada con cada actividad.
+
+En la Figura \ref{fig:reloj1} se puede observar la pantalla principal de la aplicación del reloj.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=5cm]{reloj.png}
+	\caption{Pantalla principal de inicio de actividades}
+	\label{fig:reloj1}
+\end{figure}
+
+Es importante destacar que el acceso a los datos de los sensores está gestionado por el sistema operativo de Apple para proteger la privacidad del usuario. Por ello, aunque se declaran los sensores a utilizar, no es posible forzar una lectura en un instante preciso. El sistema optimiza la frecuencia de las mediciones; si bien algunas requieren periodos prolongados, los sensores seleccionados para este estudio (como el de frecuencia cardíaca) permiten obtener datos con alta frecuencia, casi en tiempo real, especialmente durante una sesión de entrenamiento activa.
+
+
+\section{Integrar recursos de Apple}  
+
+La elección de los frameworks que ofrece Apple fue una decisión estratégica para el desarrollo, ya que simplifican considerablemente la creación de aplicaciones robustas en el área de la salud. Para este proyecto, HealthKit y ResearchKit fueron los pilares tecnológicos encargados de generar las interfaces de usuario y gestionar el acceso a los datos. La utilización de estos recursos no solo agilizó el proceso de desarrollo, sino que también aseguró la consistencia de la interfaz y garantizó un manejo seguro y estandarizado de la información sensible de los participantes.
+
+Todas las vistas correspondientes a los formularios y tests fueron construidas programáticamente utilizando los módulos de ResearchKit. Este framework permite generar flujos de encuestas complejos de manera dinámica, lo que mejora significativamente la experiencia del usuario y reduce el tiempo de desarrollo. Por su parte, HealthKit fue el framework exclusivo para gestionar el acceso a la base de datos de salud del usuario y para la activación de los sensores del Apple Watch durante las sesiones de entrenamiento.
+
+En la Figura \ref{fig:vistas} se pueden observar ejemplos de las diversas interfaces que ResearchKit puede generar, así como los distintos tipos de preguntas que ofrece. Esta capacidad evita la necesidad de diseñar y programar cada pregunta en ventanas individuales, optimizando la organización de las vistas y la interacción con el participante.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\textwidth]{vistas.png}
+	\caption{Vistas generadas por ResearchKit}
+	\label{fig:vistas}
+\end{figure}
+
+\section{Descargar en iPhone y Apple Watch}  
+
+Para la fase de recolección de datos de esta investigación, la aplicación se utilizó de manera controlada en pruebas de laboratorio con los participantes. No obstante, se desarrolló con la capacidad de ser publicada en la App Store en el futuro. Una eventual aprobación y publicación oficial permitiría escalar el estudio, facilitando que un mayor número de usuarios pueda descargarla y participar en futuras fases de la investigación.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=8cm]{apps.png}
+	\caption{Visualización de aplicaciones}
+	\label{fig:apps}
+\end{figure}
+
+En la Figura \ref{fig:apps} se puede observar cómo se visualizaría la aplicación una vez descargada e instalada en los diferentes dispositivos. El sistema fue diseñado para que ambos equipos estén vinculados; de esta manera, los datos biométricos obtenidos desde el Apple Watch se recopilan y procesan preliminarmente en el iPhone para su posterior envío a la base de datos centralizada.
+
+Una publicación a gran escala facilitaría la implementación de una estrategia de difusión para incrementar el número de participantes. Esto es relevante porque recolectar una mayor cantidad de datos fortalecería la fiabilidad y variabilidad de los resultados, evitando sesgos en el trabajo, permitiendo así entrenar modelos de aprendizaje automático más robustos y generalizables.
+
+
+\section{Hacer Tests y Formularios}  
+La implementación de los instrumentos de evaluación subjetiva fue una de las tareas centrales del desarrollo. El objetivo fue digitalizar tres pruebas fundamentales para caracterizar a los participantes: el test IPAQ, el test MMSE y una historia clínica adaptada.
+
+Si bien la elaboración de una historia clínica depende del especialista, en este proyecto se optó por diseñar e implementar una versión breve con los datos más relevantes para el contexto del estudio. En la Figura \ref{fig:HisC} se pueden observar ejemplos de las preguntas implementadas utilizando los componentes de ResearchKit.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\textwidth]{HisC.png}
+	\caption{Ejemplos de preguntas en Historia Clínica}
+	\label{fig:HisC}
+\end{figure}
+
+Para el Cuestionario IPAQ, se implementó la versión corta que evalúa cuatro dominios de actividad: física intensa, física moderada, caminata y tiempo sentado. A partir de las respuestas, la aplicación podría calcular si una persona cuenta con un nivel de actividad física alto, moderado o bajo. 
+
+En la Figura \ref{fig:ipaq3} se muestran capturas de pantalla de la implementación, donde destaca el uso de componentes de ResearchKit como el picker (rueda giratoria de selección) para facilitar el ingreso de datos numéricos.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\textwidth]{ipaq2.png}
+	\caption{IPAQ desde iPhone}
+	\label{fig:ipaq3}
+\end{figure}
+
+De igual manera, se implementó el cuestionario MMSE para obtener una caracterización del estado mental de los usuarios. Como se muestra en la Figura \ref{fig:mmse2}, se tradujeron las distintas áreas de la prueba a formatos de pregunta interactivos dentro de la aplicación.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.9\textwidth]{mmse2.png}
+	\caption{MMSE desde iPhone}
+	\label{fig:mmse2}
+\end{figure}
+
+Como se puede observar en las Figuras \ref{fig:ipaq3}, \ref{fig:mmse2} y \ref{fig:HisC} la fortaleza de ResearchKit radica en su capacidad para generar múltiples tipos de preguntas (abiertas, cerradas, de opción múltiple, de rueda giratoria, etc.), permitiendo recopilar información diversa y adaptada a las necesidades de cada sección del estudio.
+
+\section{Hacer las actividades} 
+Si bien no solo los test proporcionan información relevante sobre el paciente, también es fundamental recopilar los datos biométricos de los participantes. Para ello, se requiere que los usuarios realicen diversas actividades físicas que varían en intensidad, desde las menos demandantes hasta las más exigentes. Estas actividades son:
+
+\begin{itemize}
+	\item \textbf{Reposo: }Este ejercicio sirve para conocer los datos del cuerpo sin algún requerimiento físico. El usuario debe relajarse y esperar 10 minutos para que el reloj pueda tomar datos y tener un panorama del paciente en sus niveles normales.
+	\item \textbf{Estiramientos: }Los ejercicios varían en los estiramientos, pero es importante estirar el cuerpo de arriba a abajo, desde movimientos de cuello hasta movimientos de pies, dado que es una actividad no tan exigente, el reloj empezará a tomar datos en un estado de poco esfuerzo.
+	\item \textbf{Caminata: }Este ejercicio es el primero que requiere un esfuerzo físico mayor, ya que el usuario debe caminar durante 10 minutos a tal punto que puede llegar a recorrer hasta un kilómetro \cite{nike}.
+	\item \textbf{Subir y bajar escaleras: }En este ejercicio comienza a notarse un mayor desgaste físico, acompañado de la posible aparición de sudor. Debido a la intensidad de la actividad, se incluyen tiempos de descanso que permiten al usuario estirar las piernas y recuperarse brevemente.
+	\item \textbf{Jumping Jacks: }Aún más exigentes, los Jumping Jacks generan un mayor nivel de fatiga debido a su alto impacto. Por esta razón, los tiempos de ejercicio son más cortos y se incorporan descansos frecuentes para facilitar la recuperación.
+	\item \textbf{Joggings: }Por último, el ejercicio que gasta más energía, dado a sus movimientos pronunciados simulando una carrera, este ejercicio tiende a ser cansado y aumentar los niveles del cuerpo, por ello, los tiempos de ejercicio son cortos acompañados de descansos mas largos.
+\end{itemize}
+
+Se solicitó a los participantes a no realizar todos los ejercicios en una sola sesión para evitar que la fatiga acumulada generara errores en los datos. Para ejecutar las actividades, es indispensable el uso del Apple Watch. La aplicación del iPhone coordina el inicio; al presionar 'Empezar Actividad', se activa un cronómetro en el reloj y se visualizan en tiempo real algunos de los datos que se están registrando, como se ilustra en la Figura \ref{fig:reloj2}.
+
+Para realizar las actividades, es necesario llevar el reloj puesto, ya que este será el encargado de tomar los datos. La aplicación misma muestra cómo iniciar desde el celular; al presionar 'Empezar Actividad', comenzará a correr un cronómetro y se visualizarán algunos de los datos que se están registrando en ese momento. Esto se ilustra en la Figura \ref{fig:reloj2}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=5cm]{reloj2.png}
+	\caption{Muestra de datos y tiempo}
+	\label{fig:reloj2}
+\end{figure}
+
+Sin embargo, estas sesiones de entrenamiento deben ser programados con un recurso llamado Workouts. Las sesiones de entrenamiento o Workouts, permiten rastrear la actividad de un usuario en el Apple Watch. Durante el transcurso de la sesión, el sistema ajusta de manera precisa los sensores del reloj en función de la actividad especificada. Por ejemplo, todas las sesiones de entrenamiento generan muestras de frecuencia cardíaca de alta precisión; sin embargo, una sesión de ciclismo al aire libre produce datos precisos de ubicación, mientras que una sesión de ciclismo en interiores no proporciona esta información \cite{workouts}.
+
+Las actividades de esta primera etapa se llevaron a cabo en laboratorio bajo condiciones controladas y fueron monitoreadas en todo momento. Los participantes realizaron distintos ejercicios en un espacio cerrado, algunos de los cuales se ilustran en las Figuras \ref{fig:ejer1}, \ref{fig:ejer2}, \ref{fig:ejer3}, \ref{fig:ejer4} 
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{ir1.jpg}
+	\caption{Participante X realizando Reposo}
+	\label{fig:ejer1}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{ir2.jpg}
+	\caption{Participante X subiendo y bajando escaleras}
+	\label{fig:ejer2}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{ir3.jpg}
+	\caption{Participante X realizando Jumping Jacks}
+	\label{fig:ejer3}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=5cm]{ir4.jpg}
+	\caption{Participante X realizando Juggings}
+	\label{fig:ejer4}
+\end{figure}
+
+\section{Subir a la Base de datos}  
+Todos los datos recopilados, tanto de los formularios como de las actividades, se almacenaron de manera segura en la base de datos en la nube Firebase, específicamente en el servicio Firestore. Cada vez que un usuario completa una tarea, la aplicación muestra una ventana de agradecimiento generada por ResearchKit; al cerrarla, se inicia el proceso de envío de los datos a la nube.
+
+El tiempo de subida de la información puede tardar hasta 30 segundos. Como se mencionó anteriormente, a cada usuario se le asigna un UID, al cual se vincula toda la información. Para cada formulario, test o actividad se genera una colección en Firestore. Dentro de dicha colección, se alojan los documentos, cada uno identificado con el UID de un usuario. Cada documento contiene los datos específicos de esa tarea en diferentes campos, como se ilustra en la Figura \ref{fig:fire1}.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.95\textwidth]{Fire1.png}
+	\caption{Firestore Database}
+	\label{fig:fire1}
+\end{figure}
+
+Para comenzar el análisis, únicamente fue necesario exportar los datos y cargarlos en un entorno de programación en Python. Se eligió una base de datos en la nube debido a que la naturaleza distribuida de la recolección de datos requería una solución de almacenamiento centralizada, segura y accesible, en lugar de un servidor local.
+
+
+\section{Diseñar Modelo de Clasificación}  
+Esta etapa, correspondiente al análisis de los datos, es una de las más importantes de la investigación. El objetivo es desarrollar y comparar modelos de clasificación para categorizar las diferentes actividades físicas basándose en los datos biométricos recolectados del Apple Watch.
+
+Para ello, se construye un conjunto de datos donde los biomarcadores (frecuencia cardíaca, calorías activas, VO$_2$ Max, entre otros) se utilizan como características (features) de entrada, mientras que el tipo de actividad realizada (Reposo, Caminata, Escaleras, etc.) se emplea como etiqueta (label) que el modelo debe predecir.
+
+Antes de entrenar los modelos, los datos se someten a un procesamiento previo que incluye varios pasos:
+
+\begin{itemize} 
+	\item Selección de columnas: ya que se tienen demasiadas columnas debido a la cantidad de datos por persona se eligen las columnas de entrada relevantes y la columna objetivo.
+	\item Normalización: las características numéricas se normalizan utilizando StandardScaler, centrando la media en 0 y ajustando la desviación estándar a 1, con el fin de que todos los datos tengan la misma escala y mejorar el rendimiento de los modelos.
+	\item Codificación de etiquetas: las etiquetas de salida se codifican mediante OneHotEncoder, convirtiéndolas en vectores para que puedan ser interpretadas por los modelos de redes neuronales.
+	\item División de los datos: el conjunto se divide en entrenamiento y prueba, reservando el 20\% de los datos para evaluación y utilizando el 80\% restante para entrenar los modelos.
+\end{itemize}
+
+Una vez procesados los datos, se seleccionan, entrenan y evalúan distintos algoritmos de aprendizaje automático, incluyendo Regresión Logística, Random Forest, Perceptrón Multicapa y Redes Neuronales. Algunos hiperparametros que se les pusieron a los modelos se encuentran en la Tabla \ref{tab:trata}
+
+\begin{table}[htbp]
+	\centering
+	\caption{Resumen de los hiperparámetros y configuración de los modelos de clasificación.}
+	\label{tab:trata}
+	\begin{tabularx}{\textwidth}{l l X}
+		\toprule
+		\textbf{Modelo} & \textbf{Biblioteca/Implementación} & \textbf{Parámetros / Características Clave} \\
+		\midrule
+		ANN Personalizada & Propia (desde cero) & 1 capa oculta (8 neuronas), Softmax en ambas capas, 10,000 épocas, tasa de aprendizaje (LR) = 0.0001 \\
+		\addlinespace
+		MLPClassifier & Scikit-learn & 1 capa oculta (8 neuronas), \texttt{max\_iter=5000}, tasa de aprendizaje (LR) = 0.01 \\
+		\addlinespace
+		ANN Keras & TensorFlow / Keras & 1 capa oculta (8 neuronas), Softmax, optimizador Adam, 500 épocas, función de pérdida: \textit{categorical\_crossentropy} \\
+		\addlinespace
+		Regresión Logística & Scikit-learn & \texttt{max\_iter=50000} para asegurar convergencia \\
+		\addlinespace
+		Random Forest & Scikit-learn & 100 estimadores (árboles de decisión) \\
+		\addlinespace
+		K-NN & Scikit-learn & 2 vecinos más cercanos (\(k=2\)) \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+
+El uso de varios modelos permite realizar un análisis comparativo de su rendimiento y determinar cuál distingue de manera más precisa entre los diferentes tipos de actividad física, utilizando exclusivamente los datos obtenidos del Apple Watch.
+
+\section{Clasificar por Actividades}  
+
+En esta etapa, se aplican los modelos de clasificación previamente entrenados para identificar el tipo de actividad física realizada por los participantes, basándose en los patrones extraídos de los datos biométricos recolectados durante las pruebas de laboratorio. 
+
+Este proceso no solo permite validar la precisión y el correcto funcionamiento del sistema de recolección y análisis de datos, sino que también genera una herramienta base que puede ser utilizada en futuras investigaciones para ampliar el estudio a escalas mayores, analizar patrones de actividad física a lo largo del tiempo y explorar posibles relaciones con el sedentarismo y el deterioro cognitivo.
+
+Sin embargo, debido al elevado número de variables empleadas para la clasificación, es decir, a la alta dimensionalidad del problema, no resulta factible representarlo de manera gráfica. En su lugar, la validación se realiza únicamente a través de los resultados obtenidos en métricas como precisión, error y otras medidas de desempeño.

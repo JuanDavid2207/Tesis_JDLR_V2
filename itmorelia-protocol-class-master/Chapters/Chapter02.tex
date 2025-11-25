@@ -1,0 +1,501 @@
+%!TeX root=../thesisStructure.tex
+% Chapter 2
+\chapter{Marco Teórico} % Chapter title
+\label{ch:marcoteorico} 
+
+Los descubrimientos científicos avanzan cada día gracias a los constantes progresos tecnológicos. Por esta razón, las nuevas investigaciones deben incorporar las tecnologías emergentes para mantenerse actualizadas. En el presente proyecto serán integradas herramientas tecnológicas tales como el iPhone, Apple Watch, biomarcadores digitales, modelos de clasificación, entre otras para abordar la relación entre sedentarismo y deterioro cognitivo.
+
+El deterioro cognitivo es una condición que afecta el rendimiento de las capacidades mentales de las personas y que, con el paso del tiempo, puede convertirse en una enfermedad severa. En etapas avanzadas, puede provocar una pérdida casi total de la memoria, al grado de que la persona no reconozca ni siquiera a sus seres más cercanos. Una de las causas que contribuyen al avance de esta condición es la baja actividad física, conocida como sedentarismo.
+
+El sedentarismo se define como cualquier actividad realizada durante el tiempo en que la persona está despierta, en la que se permanece en posición sentada, reclinada o tumbada, con un bajo gasto energético. En la sociedad actual, el sedentarismo es cada vez más común debido al uso extendido de dispositivos móviles, la automatización de tareas y el estilo de vida moderno. Esta tendencia aumenta significativamente el riesgo de desarrollar enfermedades crónicas relacionadas con la inactividad física, como problemas cardiovasculares, obesidad y deterioro cognitivo \cite{sedent2024l}.
+
+Para hacer uso de los biomarcadores que se obtienen de relojes inteligentes, es necesario desarrollar un software capaz de obtener datos de los sensores que sean de ayuda, como por ejemplo, giroscopios, acelerómetros, barómetros, GPS, oxigenación en sangre entre otros. Para lograr este objetivo, se desarrollará el software utilizando Xcode, un entorno integrado de desarrollo (IDE) diseñado para crear aplicaciones para dispositivos Apple, incluidos Mac, iPhone, iPad, Apple Watch y Apple TV.
+
+En la plataforma Xcode será posible realizar las diferentes aplicaciones, bajo ciertas politicas para hacer uso de los datos de los sensores de los dispositivos, pero se cuentan con distintas plataformas que serán las encargadas tanto del consentimiento de los usuarios como de la obtención de los datos de salud. Estás plataformas llevan por nombre \textbf{ResearchKit y HealthKit}.
+
+\section{Problemática en la Salud}
+
+La salud de la población se enfrenta a desafíos cada vez más complejos debido a factores relacionados con el estilo de vida moderno, entre los que destacan el sedentarismo y la disminución progresiva de la actividad física. Estos factores no solo repercuten en el estado físico general, aumentando el riesgo de enfermedades cardiovasculares y metabólicas, sino que también se han asociado con un deterioro cognitivo en distintos grupos de edad. La identificación temprana de patrones de comportamiento sedentario y de posibles indicios de deterioro cognitivo constituye un reto para los sistemas de salud, debido a la variabilidad individual y la limitada disponibilidad de herramientas precisas para su evaluación.
+
+\subsection{Sedentarismo}
+
+Si bien, el sedentarismo se presenta como uno de los principales factores de riesgo asociados al deterioro cognitivo, también actúa como un detonante de múltiples enfermedades que, sin un adecuado control, pueden derivar en complicaciones graves e incluso poner en riesgo la vida.
+
+El comportamiento sedentario se refiere a actividades que no aumentan el gasto energético sustancialmente por encima del nivel de reposo e incluye actividades como dormir, sentarse, acostarse, ver la televisión y otras formas de entretenimiento con pantalla. Operativamente, el comportamiento sedentario incluye actividades que implican un gasto energético de 1.0 a 1.5 unidades metabólicas equivalentes (\gls{MET}) \cite{Sedent2008}.
+
+El sedentarismo ha aumentado considerablemente en las últimas décadas debido al incremento en el uso de tecnología en todos los ámbitos de la vida que automatiza gran parte de las labores cotidianas, lo que incluye el entorno ocupacional en un número creciente de los sectores \cite{sedentarismo_2021}. Y con ello el aumento de defunciones por enfermedades relacionadas con el sobrepeso y la obesidad, enfermedades mostradas en la Figura \ref{fig:sede}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=8cm]{obesidadG.jpg}
+	\caption[Principales causas de mortalidad en México en 2019]{Principales causas de mortalidad en México en 2019}
+	\label{fig:sede}
+\end{figure}
+
+El sedentarismo y la inactividad física son altamente prevalentes globalmente y están asociados a un amplio rango de enfermedades crónicas y muerte prematura. El interés en la conducta sedentaria está justificado por la creciente evidencia que apunta hacia una relación entre esta conducta y el incremento en la prevalencia de obesidad, diabetes y enfermedad cardiovascular y las enfermedades crónicas no transmisibles, mismas que se encuentran entre las principales causas de muerte en todo el mundo. \cite{Sede2, sedentarismo_2021}.
+
+De acuerdo con un análisis realizado, unos 1800 millones de adultos (el 31\%, casi una tercera parte) no practicaron los niveles recomendados de actividad física en 2022. La inactividad física entre los adultos siguió una tendencia preocupante entre 2010 y 2022, ya que disminuyó en cinco puntos porcentuales \cite{whoS}.
+
+De mantenerse esta tendencia, se prevé que en 2030 se produzca un aumento adicional del 35\% de la falta de actividad física, lo cual nos alejaría todavía más del logro de la meta mundial establecida para 2030. La Organización Mundial de la Salud recomienda que los adultos dediquen cada semana 150 minutos de su tiempo a practicar una actividad física de intensidad moderada o 75 minutos si es de alta intensidad, o bien una actividad equivalente. El sedentarismo aumenta el riesgo de padecer enfermedades cardiovasculares, como el infarto de miocardio y el accidente cerebrovascular, así como diabetes de tipo 2, demencia y ciertos tipos de cáncer, como el de mama y el de colon \cite{whoS}.
+
+Entre las enfermedades asociadas a la inactividad física se encuentra el deterioro cognitivo, la actividad física puede ser un método preventivo para ralentizar el deterioro cognitivo a lo largo de la vida. La población que ha realizado actividad física moderada o vigorosa, son más propensos a mantener los conocimientos, que los inactivos físicamente \cite{castrosede}.
+
+\subsection{Deterioro Cognitivo}
+
+Una de las condiciones importantes que se requiere analizar es el deterioro cognitivo, ya que el objetivo de esta investigación es comprobar la relación entre el sedentarismo y su impacto en el deterioro cognitivo en distintos pacientes.
+
+Llevar una vida activa, regular el descanso, mantener una dieta equilibrada y alejarnos de sustancias tóxicas no solo condiciona nuestra salud física, sino también nuestra salud mental.
+
+Según diferentes investigaciones, el sedentarismo aumenta la apatía, genera pérdidas de memoria, activa sentimientos de insatisfacción o desmotivación, y desregula el control de impulsos \cite{cerebro}. En general, una vida sedentaria puede llevar al desarrollo de deterioro cognitivo.
+
+El deterioro cognitivo se refiere a que la persona comienza a tener dificultades en su funcionamiento intelectual, aspectos con los que se desenvuelven en un entorno e interactúan con otras personas \cite{sedentUCM}.
+
+En la actualidad el deterioro cognitivo persiste como un concepto mal delimitado y poco consensuado, que refleja una disminución del rendimiento de, al menos, una de las capacidades mentales o intelectivas siguientes: memoria, orientación, pensamiento abstracto, lenguaje, capacidad de juicio y razonamiento, capacidad para el cálculo y la habilidad constructiva, capacidad de aprendizaje y habilidad visuespacial \cite{deteriorocuba}.
+
+Diferentes estudios han revisado la relación entre los factores  de  riesgo  cardiovascular  y  metabólico con deterioro cognitivo, especialmente hipertensión arterial, diabetes mellitus (DM), dislipidemia, tabaquismo, consumo de alcohol, sedentarismo, sobrepeso, obesidad y disfunción tiroide \cite{deteriorocolombia}.
+
+A su vez la presencia de deterioro cognitivo aumenta el riesgo y eventual tránsito hacia la demencia, especialmente la demencia de tipo Alzheimer. La enfermedad de Alzheimer es un trastorno cerebral que destruye lentamente la memoria y la capacidad de pensar y, con el tiempo, la habilidad de llevar a cabo hasta las tareas más sencillas.\cite{deterchile, Alzhe}.
+
+\subsubsection{Tipos de deterioro cognitivo}
+
+\begin{itemize}
+\item \textbf{Deterioro cognitivo subjetivo (\gls{DCS}):} Describe a pacientes que expresan preocupación por cambios cognitivos, pero que obtienen resultados normales en las pruebas cognitivas \cite{typesCog}.
+\item \textbf{Deterioro cognitivo leve (\gls{DCL}):} Describe a pacientes que presentan preocupación por cambios cognitivos —ya sea expresada por el propio paciente o por un informante—, junto con evidencia objetiva de afectación cognitiva en uno o más dominios, pero con preservación relativa de la función independiente, de modo que no cumplen criterios de demencia. Por lo general, una persona con \gls{DCL} es menos eficiente al realizar las actividades complejas diarias.
+El \gls{DCL} puede clasificarse como temprano o tardío, dependiendo de la gravedad de los síntomas \cite{typesCog}.
+\item \textbf{Demencia:} Describe a un paciente con preocupación por deterioro cognitivo, afectación cognitiva objetiva y discapacidad. La demencia se diferencia del \gls{DCL} porque sus síntomas cognitivos son lo suficientemente graves como para interferir con la realización de actividades cotidianas.
+La demencia puede caracterizarse además como leve, moderada o grave, según el grado de funcionalidad:
+En la demencia leve, el paciente es independiente en las actividades básicas del día y requiere algo de ayuda para las actividades complejas.
+En la demencia moderada, el paciente necesita algo de ayuda en las actividades básicas del día y requiere asistencia o es dependiente en las actividades normales diarias.
+En la demencia grave, el paciente requiere ayuda o es totalmente dependiente para las actividades básicas diarias y es dependiente para las actividades complejas diarias \cite{typesCog}.
+\end{itemize}
+
+
+\section{Variables de Estudio e Instrumentos de Evaluación}
+
+La investigación requiere recolectar tanto las respuestas a cuestionarios como variables físicas generadas por el cuerpo durante la actividad física. Dispositivos como los smart-watch pueden obtener estos datos con el apoyo de un teléfono móvil. El procedimiento consiste en poner a los participantes a realizar actividades físicas específicas y, utilizando herramientas orientadas al monitoreo de la salud, registrar información útil para estimar su estado físico y general de salud, estos datos se les conoce como biomarcadores.
+
+Los biomarcadores son indicadores biológicos que permiten evaluar de manera objetiva el estado fisiológico y metabólico de una persona, proporcionando información precisa sobre su condición física y salud general. Su medición es fundamental para monitorear el desempeño durante la actividad física y detectar cambios relevantes en el tiempo.
+
+Los instrumentos utilizados para evaluar la salud permiten conocer el estado físico y mental de un paciente, así como llevar un registro histórico de su evolución a lo largo del tiempo. Estas herramientas son esenciales para obtener información precisa que ayude en la toma de decisiones clínicas y el monitoreo continuo. 
+
+Si bien los exámenes de salud son esenciales, los profesionales necesitan documentos que faciliten la documentación de los procedimientos realizados y la forma en que se aplican a cada persona. Esto garantiza un seguimiento adecuado y un manejo efectivo de la información clínica. Estos documentos pueden incluir formularios específicos que evalúan distintos aspectos de la salud \cite{formu1}.
+
+Por otro lado, las pruebas médicas, también conocidas como tests, ayudan a detectar enfermedades, realizar diagnósticos, planificar tratamientos, verificar su efectividad o monitorear una condición \cite{testM}. Según el área de estudio, existen distintos tipos de pruebas que aportan información relevante en contextos específicos. 
+
+En este estudio con ayuda del Apple Watch y el iPhone, se recopilarán biomarcadores destinados al análisis y clasificación de actividades físicas. Para ello, las distintas actividades realizadas por los participantes, junto con los cuestionarios aplicados, serán los encargados de obtener la información necesaria para su posterior análisis.
+
+\subsection{Biomarcadores} 
+
+Para logar estimar la relación entre el deterioro cognitivo y el sedentarismo, es fundamental contar con distintos datos fisiológicos obtenidos del cuerpo. Para ello, se requiere la colocación de sensores que recopilen datos específicos, conocidos como biomarcadores.
+
+El término \textbf{biomarcador}, compuesto de marcador biológico, se refiere a una amplia subcategoría de signos médicos, es decir, indicaciones objetivas del estado de salud observadas desde fuera del paciente, que pueden medirse con precisión y reproducibilidad. Los signos médicos contrastan con los síntomas médicos, que se limitan a las indicaciones de salud o enfermedad percibidas por los propios pacientes \cite{biomarkers2}.
+
+Estos permiten evaluar procesos biológicos, condiciones fisiológicas o enfermedades en organismos vivos. Estos marcadores se encuentran en diversos materiales biológicos, como la sangre, la orina, la saliva, los tejidos e incluso en material genético como el ADN \cite{biomarkers6}.
+
+Lo que permite confiar en los detalles factuales sobre alguna enfermedad. Las intervenciones basadas en biomarcadores pueden permitir a los profesionales de la salud seleccionar los tratamientos más efectivos para cada paciente, mejorando así las tasas de respuesta y reduciendo la carga de ensayo y error.  \cite{biomarkers4}.
+
+Los biomarcadores abarcan diversas áreas científicas y se utilizan para medir diferentes parámetros relacionados con la salud y el diagnóstico médico, como por ejemplo \cite{biomarkers5}:
+
+\begin{itemize}
+	\item Procesos biológicos normales del organismo, como la frecuencia cardíaca, la presión sanguínea y la temperatura.
+	\item Procesos patológicos del organismo, como el estado o la fase de una enfermedad.
+	\item Respuesta del organismo a algún tratamiento o medicamento.
+\end{itemize}
+
+\subsection{Biomarcadores digitales}
+
+La digitalización de nuestro mundo que impacta la vida diaria y la atención médica amplía el espectro de la posible fuente y los métodos utilizados para medir biomarcadores e introduce una nueva dimensión de características medibles \cite{biomarkers7}.
+
+Los biomarcadores  digitales son un tipo específico de biomarcador que se refiere a datos recopilados mediante dispositivos o tecnologías digitales para monitorizar, medir y analizar diversas características fisiológicas, conductuales o cognitivas de las personas. Estos biomarcadores digitales se generan mediante el uso de teléfonos inteligentes, wearables, relojes inteligentes, pulseras de actividad física, sensores u otras tecnologías de salud digital \cite{biomarkers6}.
+
+Por lo tanto, los biomarcadores digitales tienen el potencial de ofrecer información valiosa sobre la salud de los pacientes. Suelen tener una alta resolución temporal (hasta casi continua), suelen ser objetivos (y no están sujetos a la variabilidad interobservador) y pueden tener una alta validez externa, ya que pueden aplicarse en el entorno cotidiano del paciente \cite{biomarkers7}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=9.5cm]{biodig.png}
+	\caption{Biomarcador digital}
+	\label{fig:biomark}
+\end{figure}
+
+Para cada tema de investigación es fundamental identificar los distintos datos biométricos necesarios, especialmente aquellos que están directamente relacionados con el objetivo principal del estudio. En este caso, se requiere analizar ciertos datos clave vinculados a la actividad física, siendo los más relevantes los siguientes:
+
+\begin{table}[H]
+	\centering
+		\caption{Descripción de métricas fisiológicas monitoreadas}
+		\vspace{8pt}
+	\begin{tabular}{lp{10cm}}
+		\hline
+		\textbf{Métrica} & \textbf{Descripción} \\
+		\hline
+		Frecuencia cardiaca & La frecuencia cardiaca es el número de veces que se contrae el corazón durante un minuto (latidos por minuto) \cite{FC}.  \\
+
+		Calorías activas & Estas son las calorías que usted quema haciendo una actividad física, no sedentaria \cite{calorie}. \\
+		
+		Calorías basales & Son las calorías que quema cuando su cuerpo está en un estado sedentario, sin estrés y estando despierto \cite{calorie}. \\
+
+		VO\textsubscript{2} Max & VO\textsubscript{2}  máx. es el volumen (V) máximo (máx.) de oxígeno (O\textsubscript{2} ) que su cuerpo puede utilizar durante el ejercicio \cite{vo2}. \\
+		\hline
+	\end{tabular}
+	\label{tabla:metricas}
+\end{table}
+Aunque el Apple Watch integra una amplia variedad de sensores, no todos son viables para ser utilizados en actividades de corta duración. Sin embargo, las métricas presentadas en la Tabla~\ref{tabla:metricas} corresponden a aquellas que ofrecen mayor disponibilidad y confiabilidad en intervalos de tiempo reducidos, lo que las hace especialmente útiles para estudios breves o sesiones de monitoreo en tiempo real.
+
+\subsection{International Physical Activity Questionaire (IPAQ)}
+
+El International Physical Activity Questionaire (IPAQ) es un cuestionario con validez y confiabilidad aceptada internacionalmente, que permite medir el grado de actividad física en diferentes poblaciones entre 15 y 69 años.
+
+Este cuestionario interroga sobre la actividad física relacionada con el trabajo, transporte, actividad en casa, tiempo libre y determina los grados de actividad física en función de los equivalentes metabólicos (MET) consumidos durante dicha actividad \cite{ipaq}
+
+El IPAQ consta de 7 preguntas acerca de la frecuencia, duración e intensidad de la actividad (moderada e intensa) realizada los últimos siete días, así como el caminar y el tiempo sentado en un día laboral. Se puede aplicar me- diante entrevista directa, vía telefónica o encuesta auto-cumplimentada.
+
+La versión corta,consta de 7 ítems y proporciona información acerca del tiempo que la persona emplea en reaizar actividades de intensidad moderada y vigorosa, en caminar y en estar sentado. Especialmente recomendada cuando en investigación se pretende la monitorización poblacional.
+La versión larga tiene 27 ítems y recoge información acerca de las actividades de mantenimiento del hogar, jardinería, ocupacionales, transporte, tiempo libre y actividades sedentarias. Al ser más larga y compleja que la versión corta, limita su uso en estudios de investigación.
+Ambas versiones evalúan tres características de la actividad física (AF): intensidad (leve, moderada o vigorosa), frecuencia (días por semana) y duración (tiempo por día) \cite{ipaq2}.
+
+Un ejemplo del cuestionario IPAQ a utilizar se puede encontrar en el Anexo \ref{sec:IPAQ}  \cite{exIPAQ}.
+
+\subsection{Mini Mental State Examination (MMSE)}
+
+El Mini Examen del Estado Mental (MMSE) o Examen Mini Mental de Folstein es una prueba breve y cuantitativa que puede utilizarse para detectar precozmente y evaluar la gravedad de los déficits cognoscitivos, para seguir el curso de los cambios cognoscitivos y para evaluar la respuesta al tratamiento que consta de 11 áreas cognitivas. Fue desarrollada por los doctores M. Folstein, S. Folstein, McHugh y Fanjiang en 1975 y ha sido ampliamente utilizada, en el ámbito clínico, la docencia y la investigación epidemiológica \cite{MMSE1}.
+
+
+\begin{longtable}{p{4cm}p{10cm}}
+	\caption{Áreas del MMSE} \\ % Aquí agregas el título
+	\hline
+	\textbf{Categoría} & \textbf{Descripción} \\ 
+	\hline
+	{Orientación temporal} & Preguntas que evalúan la conciencia del individuo sobre la fecha, el día de la semana, el mes, el año… \vspace{6pt} \\
+
+	{Orientación espacial} & Preguntas que evalúan la conciencia del individuo sobre su ubicación actual. \vspace{6pt}\\
+
+	{Fijación} & Se le pide al individuo que recuerde y repita una lista de palabras. \vspace{6pt} \\
+	
+	{Atención y cálculo} & Preguntas que evalúan la capacidad de atención y la capacidad de realizar cálculos matemáticos simples. \vspace{6pt}\\
+	
+	{Memoria} & Recordar las palabras que se le dieron para repetir al principio de la prueba (fijación).\vspace{6pt} \\
+	
+	{Nominación} & Se evalúa la capacidad de nombrar objetos que se le muestran.\vspace{6pt} \\
+	
+	{Repetición} & Se le pide que repita una oración. \vspace{6pt}\\
+	
+	{Comprensión} & Se evalúa si el individuo puede seguir instrucciones complejas. \vspace{6pt}\\
+	
+	{Lectura} & Leer una frase y hacer lo que en ella se indica. \vspace{6pt}\\
+	
+	{Escritura} & Se le pide que escriba una oración completa. \vspace{6pt}\\
+	
+	{Dibujo} & Se le pide que copie un dibujo. \vspace{6pt}\\
+	\hline
+	
+\end{longtable}
+
+Un ejemplo del MMSE a utilizar se puede encontrar en el Anexo \ref{sec:MMSE}  \cite{exMMSE}.
+
+
+\subsection{Historia Clínica}
+
+La historia clínica, definida como el conjunto de documentos derivados de la relación médico/ paciente, que a partir de la segunda mitad del siglo XX se convirtió en el vínculo directo entre los usuarios y el hospital, en la atención primaria se le denomina historia de salud.1 Además de los datos clínicos relacionados con la situación del paciente, su proceso evolutivo, tratamiento y recuperación, ese expediente no se limita a contener una simple narración o exposición de hechos, sino que incluye juicios, documentaciones, procedimientos, informaciones y consentimiento de la persona enferma, basados en el principio de autonomía, en su reconocimiento y aceptación del estado de salud o enfermedad que presenta y en su participación en las tomas de decisiones.
+
+Para que dicha relación médico/paciente sea plenamente exitosa, debe fundarse en un compromiso responsable, leal y auténtico, entre otros aspectos caracterizado por: profesionalidad, ayuda a pacientes y licitud, puesto que en la norma jurídica se establece que la historia clínica deviene un documento indispensable. 
+
+Entre las funciones de la historia clínica figuran: docencia e investigación, epidemiología, mejora continua de la calidad de vida, gestión y administración, así como elementos medicolegales, de donde se infiere que existen diferentes modelos para ser llenados \cite{HisClin1}.
+
+Una historia clínica puede varias de acuerdo a las necesidades del profesional, sin embargo las áreas más comunes a tocar son \cite{HisClin2}:
+
+\begin{itemize}
+	\item Su nombre, fecha de nacimiento, tipo de sangre y contacto de emergencia
+	\item Fecha de su último examen físico
+	\item Fechas y resultados de las pruebas y estudios
+	\item Enfermedades más importantes y cirugías, con fechas
+	\item Una lista de las medicinas que toma, sus dosis y durante cuánto tiempo las ha tomado
+	\item Cualquier tipo de alergia
+	\item Cualquier enfermedad crónica
+	\item Cualquier antecedente de enfermedades en su familia
+\end{itemize}
+
+La historia clínica médica es aquella que refleja de forma fidedigna todas las características clínicas del paciente y su evolución periódica. Es importante que los médicos interioricen la necesidad de reflejar todo el pensamiento profesional, durante la atención del paciente, para lograr mayor calidad de la misma \cite{hiscli3}.
+
+Dado que cada profesional de la salud o del área es libre de hacer un formato particular de una historia clínica es difícil mencionar la estructura perfecta de una ya que se adapta a las necesidades, sin embargo se muestra un ejemplo de como se puede realizar en el Anexo \ref{sec:HC} \cite{exHisClin}.
+
+\subsection{Consentimiento Informado}
+
+El consentimiento informado es la expresión tangible del respeto a la autonomía de las personas en el ámbito de la atención médica y de la investigación en salud. El consentimiento informado no es un documento, es un proceso continuo y gradual que se da entre el personal de salud y el paciente y que se consolida en un documento.
+
+Mediante el consentimiento informado el personal de salud le informa al paciente competente, en calidad y en cantidad suficientes, sobre la naturaleza de la enfermedad y del procedimiento diagnóstico o terapéutico que se propone utilizar, los riesgos y beneficios que éste conlleva y las posibles alternativas \cite{consentimiento}.
+
+El procedimiento de consentimiento informado debe ser comentado entre la persona y su médico. Debería alentarse a las personas afectadas a preguntar acerca de su enfermedad y de las posibilidades de tratamiento, y el personal médico debería dar a conocer los hechos y sus opiniones, así como proporcionar apoyo y consejo. Los médicos deben presentar la información de modo que resulte comprensible para el paciente y que transmita con claridad los daños y los beneficios \cite{consentimeinto2}.
+
+Es en este contexto, en que médicos y profesionales de la salud deben mejorar sus habilidades de comunicación, de tal forma que se privilegie el derecho del paciente de elegir lo mejor para él o ella, basado en sus principios, filosofía, religión, creencias y características personales \cite{consentimiento3}.
+
+
+\subsection{Actividades Físicas}
+
+La actividad física es el movimiento del cuerpo que pone a trabajar los músculos y que exige un gasto de energía \cite{immsAct}.
+
+La OMS define la actividad física como todo movimiento corporal producido por los músculos esqueléticos que requiere consumir energía. En la práctica, consiste en cualquier movimiento, realizado incluso durante el tiempo de ocio, que se efectúa para desplazarse a determinados lugares y desde ellos, para trabajar o para llevar a cabo las actividades domésticas. La actividad física, tanto moderada como intensa, mejora la salud. Entre las actividades físicas más comunes cabe mencionar: caminar, montar en bicicleta, pedalear, practicar deportes y participar en juegos y actividades recreativas. Todas las personas pueden realizarlas y disfrutar de ellas en función de su capacidad \cite{whoAct}.
+
+La práctica regular de actividad física es una opción eficiente para disminuir los factores de riesgo asociados con Enfermedades No Transmisibles (\gls{ENT}) capaz de producir efectos benéficos para la salud física, fisiológica, mental y social en quienes la practican \cite{PA}.
+
+la AF regular reduce los niveles de ansiedad, la presión arterial, mejora los hábitos de sueño, función cognitiva y la sensibilidad a la insulina en diferentes grupos etarios \cite{PA}.
+
+Las recomendaciones internacionales sobre la práctica de actividad física establecen los requerimientos mínimos necesarios para obtener beneficios para la salud, así la adopción de estos requerimientos a su vez, mejoran la condición física, mental y social de las personas \cite{PA}.
+
+La selección de actividades para la investigación es bastante importante ya que no cualquier actividad es de ayuda para reducir riesgos de enfermedades y por consecuencia analizar los biomarcadores que estos recolectan. Por ello revisando la literatura se han encontrado recomendaciones que diferentes instituciones reportan.
+
+En la Tabla \ref{tab:exer} se enlistan algunas de las recomendaciones de la práctica de actividad física por diferentes instituciones de salud. 
+
+\begin{table}[h!]
+	\centering
+		\caption{Recomendaciones de actividad física por institución \cite{PA}}
+	\begin{tabular}{p{0.48\textwidth} p{0.48\textwidth}}
+		\hline
+		\textbf{Institución} & \textbf{Recomendación} \\ \hline
+		
+		Centros para el control y la prevención de enfermedades de acuerdo 
+		con las guías de actividad física para los americanos 
+		& 
+		Ejercicios de fortalecimiento muscular que trabajen todos los grupos musculares 
+		principales (piernas, caderas, espalda, abdomen, pecho, hombros y brazos). \\
+		
+		Colegio Americano de Medicina Deportiva 
+		& 
+		Realizar actividad aeróbica como correr, caminar, nadar, ciclismo y 
+		otros deportes de resistencia. \\
+		
+		Guías Canadienses para la actividad física 
+		& 
+		La actividad física debe realizarse en periodos de al menos 
+		10 minutos de duración. \\ 
+		
+		Organización Panamericana de la Salud
+		& 
+		Proyecto \textbf{Escalera a la Salud}, consiste en utilizar escaleras en lugar de ascensores \cite{PA2}.\\ \hline
+		
+	\end{tabular}
+
+	\label{tab:exer}
+\end{table}
+
+Dadas las recomendaciones, se hizo una selección de actividades de utilidad para la investigación. El reposo siendo la primer actividad física integrada, es la requiere un completo y absoluto descanso, para monitorear los niveles estables del cuerpo. 
+Como el Colegio Americano de Medicina Deportiva recomienda caminar y correr como actividad aeróbica, se decide ocupar un espacio en la investigación, el caminar y los joggings, que es una variación de correr en sin moverse de lugar, añadiendo además los jumping jacks que se considera un ejercicio de resistencia. Otro ejercicio que recomiendan los centros para el control y la prevención de enfermedades es realizar ejercicio del fortalecimiento muscular, por ello, los estiramientos fueron una opción considerada, además de la subida y bajada de escaleras ya que combina el fortalecimiento muscular y es una actividad de resistencia además de ser una actividad recomendada para disminuir el Índice de Masa Corporal (\gls{IMC}) de las personas que lo realizan \cite{PA2}.
+
+A pesar de las recomendaciones que estas y otras instituciones dan cada vez hay más gente que no se mueve lo suficiente, y esto se debe, en gran parte, a que hemos cambiado nuestro estilo de vida hacia un modelo más sedentario.
+
+Vivimos en sociedades industrializadas y el desarrollo de la tecnología nos ha facilitado muchas tareas que antes requerían de un mayor esfuerzo; realizamos más desplazamientos en coche y otros medios de locomoción, muchos de los trabajos que desempeñamos no requieren mucho esfuerzo físico y cada vez son más numerosas las ofertas de ocio que no exigen moverse; todo esto está influyendo considerablemente en la salud general de la población mundial y en el aumento del número de personas con problemas de salud como la diabetes, las enfermedades cardiovasculares o el cáncer \cite{estiSede}.
+
+\section{Tecnologías para la Recolección y Almacenamiento}
+
+Actualmente, existen diversas tecnologías y dispositivos que permiten la recolección de datos de salud de manera objetiva y precisa. Estos instrumentos incluyen cuestionarios, pruebas médicas y actividades físicas que, mediante la medición de biomarcadores, proporcionan información relevante sobre el estado físico y cognitivo de los participantes. La utilización de estas tecnologías facilita la captura de datos en tiempo real y permite un seguimiento continuo de la condición de los individuos, lo que resulta fundamental para estudios de salud y bienestar.
+
+En este contexto, la Organización Mundial de la Salud (OMS) define la salud como un estado de completo bienestar físico, mental y social, y no únicamente como la ausencia de enfermedades, subrayando que la salud de la población es un requisito esencial para lograr paz y seguridad, y depende de la cooperación entre individuos y Estados \cite{omssalud}. Promover el bienestar y garantizar una vida sana a todas las edades es clave para la construcción de sociedades prósperas \cite{omsart}. La integración de tecnologías de recolección de datos con sistemas de almacenamiento seguros permite, por tanto, realizar evaluaciones precisas y continuas, contribuyendo al monitoreo efectivo de la salud y al análisis integral del estado físico y cognitivo de los participantes.
+
+Por ello, es fundamental contar con tecnologías de monitoreo de salud que permitan evaluar continuamente el estado físico y detectar posibles anomalías de manera temprana. Actualmente existen distintos dispositivos que ayudan a este monitoreo, que facilita la recopilación y análisis de los datos.
+
+\subsection{Reloj Inteligente: Apple Watch}
+
+Actualmente existe un concepto que ha revolucionado en el ámbito tecnológico, el wearable. Los wearables son dispositivos que podemos usar como parte de nuestra vestimenta, ya sea a modo de pulsera, reloj u otro tipo de complemento que antes era solo eso, un complemento, y que nos dan información que puede sernos de gran utilidad \cite{moroWearable}. 
+
+El reloj inteligente o smartwatch ha sido y es el dispositivo wearable por excelencia en los últimos años y se prevé que en los próximos lo siga siendo. Un dispositivo que aporte funciones diferentes a las actuales y que permita realizar acciones cotidianas de forma más cómoda es la meta que persiguen todos los fabricantes \cite{moroWearable}.
+
+Un reloj inteligente es un dispositivo electrónico de pulsera que funciona, por lo general, conectado a un celular y hasta cierto punto de forma interactiva y autónoma.
+
+Estos relojes inteligentes no solo heredan las funciones de los relojes tradicionales, como la visualización de la hora, el cronómetro y el despertador, sino que también integran muchas funciones de los teléfonos inteligentes en un dispositivo de pulsera \cite{smartwatch}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{watch.jpg}
+	\caption[Algunos Smart-Watch de la marca Apple]{Algunos Smart-Watch de la marca Apple \cite{appleW}}
+	\label{fig:watch}
+\end{figure}
+
+Ricardo Aguilar, es su blog por Xataka comenta que el mejor smartwatch en el 2025 es uno de los modelos de Apple \cite{mejoresW}.
+
+La elección del Apple Watch como dispositivo principal para la recolección de datos en este estudio se fundamenta en varias de sus características clave. Primero, su alta penetración en el mercado de consumo asegura un ecosistema familiar para los participantes. Segundo, la precisión de sus sensores para el registro de biomarcadores como la frecuencia cardíaca y el VO$_2$ máx ha sido validada en diversas publicaciones científicas. Finalmente, su integración nativa con los frameworks HealthKit y ResearchKit simplifica drásticamente el desarrollo de aplicaciones de investigación y garantiza un manejo seguro y privado de los datos de salud. Asimismo, este reloj inteligente te facilita mandar mensajes de texto, hacer llamadas o escuchar música. Es decir, podrás tener toda la información que necesitas sin necesidad de tener tu teléfono a la mano \cite{appleWatch}.
+
+Los relojes inteligentes y los monitores de actividad física ayudan a los usuarios a monitorizar su frecuencia cardíaca, niveles de oxígeno en sangre, calidad del sueño y niveles de actividad. Los wearables avanzados pueden incluso detectar signos tempranos de problemas de salud, como ritmos cardíacos irregulares o apnea del sueño , o eventos peligrosos como caídas o accidentes de tráfico \cite{SensoresW}.
+
+\subsection{ResearchKit}
+
+En marzo del 2015 junto al Apple Watch, Apple lanzó ResearchKit, un framework para investigaciones medicas. ResearchKit permite a los investigadores crear aplicaciones móviles que utilizan la capacidad del iPhone para recopilar datos, rastrear movimientos y tomar medidas. Con el objetivo de facilitar encuestas a gran escala y estudios observacionales, así como proporcionar una nueva forma para que los investigadores recopilen datos adyuvantes sobre sujetos reclutados en otros lugares, ResearchKit ahora está demostrando su poder \cite{RRR}.
+
+ResearchKit es una plataforma de Apple para integrar la investigación médica con iOS. Algo parecido a Healthkit, la plataforma de la compañía enfocada en salud y fitness pero con un enfoque mucho más clínico y enfocado al diagnóstico y tratamiento \cite{Resea1}.
+
+ResearchKit es un proyecto enfocado en el ámbito de la ciencia ciudadana. Pero no es un proyecto más. El enorme número de usuarios de sus dispositivos puede acelerar los resultados de la investigación. Y es que los sensores y el hardware que presenta el iPhone pueden  permitirnos detectar patrones de salud, que nos sirvan a su vez como pistas para el diagnóstico de enfermedades \cite{AppleResearch1}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=7cm]{research.jpg}
+	\caption[ResearchKit]{ResearchKit \cite{resea2}}
+	\label{fig:resea2}
+\end{figure}
+
+ResearchKit es una plataforma de código abierto introducido por Apple que permite a los investigadores y desarrolladores crear potentes aplicaciones para la investigación médica. Cree fácilmente flujos de consentimiento visual, tareas activas dinámicas en  tiempo real y encuestas utilizando una variedad de módulos personalizables que puede construir y compartir con la comunidad. Y dado que ResearchKit funciona a la perfección con HealthKit, los investigadores pueden acceder a datos aún más relevantes para sus estudios, como los recuentos diarios de pasos, el uso de calorías y la frecuencia cardíaca \cite{ResearchKit1}.
+
+ResearchKit está compuesto por módulos pre-construidos que se pueden usar solos o en combinación. Hay tres módulos básicos para que los desarrolladores personalicen, lo que permite el manejo del consentimiento informado, las encuestas y las ``tareas activas". Se admite la creación de nuevos módulos \cite{RRR}.
+
+\begin{enumerate}
+	\item \textbf{Consentimiento informado: }Se muestra la información del estudio y se firma un formulario de consentimiento en el dispositivo móvil, luego se convierte a un .pdf y se envía por correo electrónico al investigador y al paciente. El consentimiento informado se evalúa exigiendo a los pacientes que pasen una prueba que demuestre que entienden el formulario de consentimiento antes de la inscripción \cite{RRR}.
+	\item \textbf{Encuestas}: Usando una interfaz de usuario precreada, las encuestas se pueden crear insertando preguntas y tipos de respuestas \cite{RRR}.
+	\item \textbf{Tareas activas: }Estos módulos recopilan datos utilizando la capacidad incorporada del dispositivo móvil. Los participantes realizan tareas estructuradas en condiciones parcialmente controladas; se recopilan las entradas para el acelerómetro, el giroscopio, la pantalla y el micrófono del iPhone \cite{RRR}.
+\end{enumerate}
+
+\subsection{HealthKit}
+
+En 2014, Apple introdujo HealthKit junto con iOS 8. HealthKit es la solución de Apple para almacenar, administrar y compartir datos de salud. HealthKit permite a los desarrolladores leer y escribir datos de salud en una base de datos administrada por el sistema operativo \cite{healthkit2}.
+
+HealthKit es más que un contenedor para almacenar y compartir datos de salud. Para el usuario, es una forma conveniente de agregar datos relacionados con la salud y la forma física. Para los desarrolladores, HealthKit es una plataforma que hace que la recopilación y gestión de datos de salud sea fácil, conveniente y potente \cite{healthkit2}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=7.4cm]{healthkit.jpg}
+	\caption[HealthKit]{HealthKit \cite{health3}}
+	\label{fig:health}
+\end{figure}
+
+HealthKit proporciona un repositorio central para datos de salud y fitness en iPhone y Apple Watch. Con el permiso del usuario, las aplicaciones se comunican con la tienda HealthKit para acceder y compartir estos datos \cite{healthkit1er}.
+
+	
+Crear una experiencia de salud y fitness completa y personalizada incluye una variedad de tareas:
+
+\begin{itemize}
+	\item Recopilación y almacenamiento de datos de salud y estado físico
+	\item Analizar y visualizar los datos
+	\item Habilitar las interacciones sociales
+\end{itemize}
+
+Las aplicaciones de HealthKit adoptan un enfoque colaborativo para construir esta experiencia. Su aplicación no necesita proporcionar todas estas características. En su lugar, puedes centrarte solo en el subconjunto de tareas que más te interesan \cite{healthkit1er}.
+
+Si bien, los datos que se obtienen es muy importante tener resguardo de ellos para próximos procesos, como lo es aplicación de métodos de machine learning, por lo tanto, se requiere tener un lugar de alojamiento .
+
+Si bien la obtención de datos es fundamental, resulta igualmente importante garantizar su resguardo seguro para futuros procesos, como la aplicación de métodos de machine learning. Por ello, es necesario disponer de un espacio de almacenamiento confiable que permita conservar la información de manera organizada y accesible.
+
+
+\subsection{Google Firebase}
+
+Firebase de Google es una plataforma en la nube para el desarrollo de aplicaciones web y móvil. 
+Su función esencial es hacer más sencilla la creación de tanto aplicaciones webs como móviles y su desarrollo, procurando que el trabajo sea más rápido, pero sin renunciar a la calidad requerida \cite{fire1}.
+
+Sus herramientas son variadas y de fácil uso, considerando que su agrupación simplifica las tareas de gestión a una misma plataforma. Las finalidades de las mismas se pueden dividir en cuatro grupos: desarrollo, crecimiento, monetización y análisis. Es especialmente interesante para que los desarrolladores no necesiten dedicarle tanto tiempo al backend, tanto en cuestiones de desarrollo como de mantenimiento.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\textwidth]{Firebase.png}
+	\caption[Google Firebase]{Google Firebase \cite{fire2}}
+	\label{fig:firebase}
+\end{figure}
+
+
+Firebase dispone de diferentes funcionalidades, que se pueden dividir básicamente en 3 grupos: Desarrollo (Develop), Crecimiento (Grow) y Monetización (Earn), a los que hay que sumar la Analítica (Analytics) \cite{fire1}.
+
+Las herramientas más utilizadas en Firebase son:
+
+\begin{itemize}
+	\item \textbf{Realtime Database}
+	\item \textbf{Autentificación de usuarios}
+	\item \textbf{Almacenamiento en la nube}
+\end{itemize}
+
+
+
+\section{Procesamiento de Datos y Modelos de clasificación}
+
+Después de recopilar los datos será necesario realizar un procesamiento adecuado, ya que con esto podremos obtener los resultados y conclusiones importantes del estudio.
+
+Asimismo, es muy importante identificar la técnica adecuada para cada proyecto. En este caso, dado que es necesario conocer el nivel de sedentarismo y deterioro cognitivo para establecer una relación entre si, se requiere el uso de un clasificador. Esto permitirá crear un entorno en el que, al obtener nuevos datos, sea posible determinar el tipo de paciente se está analizando.
+
+\subsection{Clasificadores}
+
+Los modelos de clasificación son un tipo de modelado predictivo que organiza los datos en clases predefinidas según los valores de las características \cite{ANN12}.
+
+Los modelos de clasificación se emplean cotidianamente en salud como sistemas de evaluación que permiten construir grupos homogéneos en la ayuda de pronósticos, diagnósticos, elección de terapias y cuantas situaciones requieran la discretización como herramienta para la toma de decisiones más acertadas \cite{EST}.
+
+Un clasificador es un algoritmo diseñado para ordenar o categorizar automáticamente los datos en uno o varios conjuntos denominados 'clases'. Este proceso, conocido como clasificación, se basa en la identificación de características específicas en los datos \cite{clase1}.
+
+Estos clasificadores funcionan como modelos predictivos que aprenden las características distintivas de cada clase a partir de los datos de entrada. Posteriormente, el sistema utiliza este conocimiento para asignar nuevas muestras a la clase correspondiente según los patrones previamente aprendidos. Los algoritmos de clasificación se emplean ampliamente en ciencia de datos, ya que permiten pronosticar patrones y predecir resultados de manera eficiente \cite{ANN12}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\textwidth]{clasificacion.png}
+	\caption{Clasificador}
+	\label{fig:clasificacion}
+\end{figure}
+
+Los clasificadores se utilizan principalmente en sistemas de aprendizaje supervisado, donde la clase correcta de cada ejemplo se conoce durante el entrenamiento. El objetivo principal de un clasificador es aprender de los datos de entrenamiento para posteriormente realizar predicciones precisas sobre nuevos datos no vistos \cite{clase1}.
+
+\noindent \textbf{Tipos de clasificadores} 
+
+Hay varios tipos de clasificadores utilizados en el campo del aprendizaje automático, y se pueden clasificar ampliamente de la siguiente manera:
+
+\begin{itemize}
+	\item \textbf{Clasificadores binarios: }Estos se utilizan cuando solo hay dos clases posibles. Por ejemplo, un clasificador de correo electrónico podría estar diseñado para detectar correos electrónicos no deseados y no deseados.
+	\item \textbf{Clasificadores multiclase: }Estos manejan situaciones en las que hay más de dos clases. Por ejemplo, un clasificador que clasifica los artículos de noticias en "deportes", "política", "tecnología", etc.
+	\item \textbf{Clasificadores de etiquetas múltiples: }estos pueden asignar múltiples etiquetas a cada instancia. Por ejemplo, una película podría clasificarse en múltiples géneros como "comedia", "drama" y "acción" simultáneamente.
+\end{itemize}
+
+\noindent Algunos algoritmos populares de aprendizaje automático y por lo cuál fueron utilizados para la clasificación en la investigación incluyen:
+
+\begin{itemize}
+	\item \textbf{Regresión Logística: }Es un tipo de modelado estadístico utilizado para la clasificación binaria. Se ajusta una función logística a los datos, que luego se utiliza para predecir la probabilidad de un resultado dado un conjunto de características. Uno de los algoritmos de clasificación más utilizados hoy en día es la regresión logística porque se puede aplicar a tareas de aprendizaje supervisadas y no supervisadas \cite{clas2}.
+	\item \textbf{Random Forest: }La clasificación Random Forest es un algoritmo de aprendizaje automático de conjunto que puede realizar tareas de regresión, clasificación y clasificación. Cuando se consideran muchas variables posibles, a menudo se utilizan clasificadores de bosques aleatorios en el análisis de datos \cite{clas2}.
+	\item \textbf{K-nearest neighbours (\gls{KNN}):} El algoritmo de vecinos más cercanos puede utilizarse tanto como algoritmo de regresión como de clasificación. Sin embargo, suele utilizarse en este último caso. La idea es clasificar las variables de un conjunto de datos analizando las similitudes entre ellas. Para ello, KNN utiliza un gráfico y calcula la distancia entre los distintos puntos. Los más cercanos se registran en la misma categoría \cite{clas1}.
+	\item \textbf{Multi Layer Perceptron (\gls{MLP}):} El perceptrón multicapa consiste en un sistema de neuronas simples interconectadas, o nodos, es un modelo que representa una correspondencia no lineal entre un vector de entrada y un vector de salida. Los nodos están conectados mediante pesos y señales de salida que son función de la suma de las entradas al nodo, modificadas por una simple función de transferencia no lineal o de activación \cite{clas3}.
+	\item \textbf{Artificial Neural Network (\gls{ANN})}: Las ANN son herramientas de modelado de datos estadísticos no lineales que se utilizan para describir interacciones complicadas entre entradas y salidas o para descubrir patrones. Tiene un extraordinaria capacidad para inferir significado de datos intrincados o inexactos, las redes neuronales se pueden utilizar para descubrir patrones y descubrir tendencias que son demasiado complejas para que las personas u otros sistemas informáticos las detecten \cite{clas4}.
+\end{itemize}
+
+Un clasificador funciona aprendiendo la relación entre las características de entrada y las etiquetas de clase en los datos de entrenamiento, y luego aplicando esta relación aprendida para predecir la clase de nuevos ejemplos \cite{clase1}.
+
+Los clasificadores son fundamentales para muchas aplicaciones de aprendizaje automático, ya que permiten la toma de decisiones automatizada y el análisis predictivo. Con el enfoque correcto de la capacitación y la validación, los clasificadores se pueden ajustar para proporcionar predicciones confiables y perspicaces, lo que los convierte en activos invaluables en industrias basadas en datos \cite{clase1}.
+
+\subsection{Redes Neuronales}
+
+De manera similar, una red neuronal puede actuar como un modelo de aprendizaje automático que toma decisiones imitando el funcionamiento del cerebro humano. Utiliza procesos que simulan la forma en que las neuronas biológicas trabajan en conjunto para identificar fenómenos, evaluar opciones y llegar a conclusiones \cite{ANN1}.
+
+Una red neuronal combina diversas capas de procesamiento y utiliza elementos simples que operan en paralelo, y están inspiradas en los sistemas nerviosos biológicos. Consta de una capa de entrada, una o varias capas ocultas y una capa de salida. Las capas están interconectadas mediante nodos, o neuronas; cada capa utiliza la salida de la capa anterior como entrada \cite{ann2}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.35\textwidth]{ANN.png}
+	\caption[Arquitectura típica de una red neuronal]{Arquitectura típica de una red neuronal \cite{ann2}}
+	\label{fig:ann1}
+\end{figure}
+
+Las redes neuronales se basan en datos de entrenamiento para aprender y mejorar su precisión con el tiempo. Una vez que se ajustan para obtener precisión, son herramientas poderosas en informática e inteligencia artificial, lo que nos permite clasificar y agrupar datos a alta velocidad. Las tareas de reconocimiento de voz o reconocimiento de imágenes pueden tardar minutos en lugar de horas en comparación con la identificación manual por parte de expertos humanos \cite{ANN1}.
+
+Algunas técnicas habituales de machine learning para diseñar aplicaciones de redes neuronales son el aprendizaje supervisado y no supervisado, la clasificación, la regresión, el reconocimiento de patrones y el clustering \cite{ann2}.
+
+\noindent \textbf{Aprendizaje supervisado}
+
+Las redes neuronales supervisadas se entrenan para producir las salidas deseadas como respuesta a entradas de muestra, por lo que resultan idóneas para modelar y controlar sistemas dinámicos, clasificar datos con ruido y predecir eventos futuros. Deep Learning Toolbox™ incluye cuatro tipos de redes supervisadas: feedforward, de base radial, dinámicas y de cuantificación vectorial de aprendizaje \cite{ann2}.
+
+\noindent \textbf{Clasificación}
+
+La clasificación es un tipo de machine learning supervisado en el que un algoritmo “aprende” a clasificar nuevas observaciones a partir de ejemplos de datos etiquetados \cite{ann2}.
+
+\noindent \textbf{Regresión}
+
+Los modelos de regresión describen la relación entre una variable de respuesta (salida) y una o varias variables de predicción (entrada) \cite{ann2}.
+
+\noindent \textbf{Reconocimiento de patrones}
+
+El reconocimiento de patrones es un componente importante de las aplicaciones de redes neuronales en visión artificial, procesamiento de radar, reconocimiento de voz y clasificación textual. Funciona mediante la clasificación de los datos de entrada en objetos o clases en función de características clave, ya sea mediante la clasificación supervisada o no supervisada \cite{ann2}.
+
+Por ejemplo, en la visión artificial, se emplean técnicas de reconocimiento de patrones supervisado para el reconocimiento óptico de caracteres (OCR), la detección facial, el reconocimiento facial, la detección de objetos y la clasificación de objetos. En el procesamiento de imágenes y la visión artificial, se emplean técnicas de reconocimiento de patrones no supervisado para la detección de objetos y la segmentación de imágenes \cite{ann2}.
+
+\noindent \textbf{Aprendizaje no supervisado}
+
+Las redes neuronales no supervisadas se entrenan permitiendo que la red neuronal se autoajuste continuamente a las nuevas entradas. Se emplean para inferir información a partir de conjuntos de datos que constan de datos de entrada sin respuestas etiquetadas. Se pueden utilizar para descubrir distribuciones naturales, categorías y relaciones entre categorías en los datos \cite{ann2}.
+
+
+\noindent \textbf{Clustering}
+
+El clustering es un enfoque de aprendizaje no supervisado en el cual se pueden emplear redes neuronales para el análisis de datos exploratorio a fin de localizar patrones ocultos o agrupaciones de datos. Este proceso implica la agrupación de datos por similitud. Entre las aplicaciones del análisis de clusters están el análisis de secuencias genéticas, la investigación de mercados y el reconocimiento de objetos \cite{ann2}.
+
+
+
+
+
+
+
+
+
+

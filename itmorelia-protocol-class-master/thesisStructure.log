@@ -1,0 +1,3096 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  24 NOV 2025 23:10
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**thesisStructure.tex
+(./thesisStructure.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./itmthesis.cls
+Document Class: itmthesis 2018/05/04 ITMorelia Thesis Class by Gerardo Marx
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count196
+\c@chapter=\count197
+\c@section=\count198
+\c@subsection=\count199
+\c@subsubsection=\count266
+\c@paragraph=\count267
+\c@subparagraph=\count268
+\c@figure=\count269
+\c@table=\count270
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.s
+ty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count271
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count272
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen142
+\Hy@linkcounter=\count273
+\Hy@pagecounter=\count274
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count275
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count276
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen143
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count277
+\Field@Width=\dimen144
+\Fld@charsize=\dimen145
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring ON on input line 6060.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count278
+\c@Item=\count279
+\c@Hfootnote=\count280
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2024-11-05 v7.01l Hyperref driver for pdfTeX
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count281
+\c@bookmark@seq@number=\count282
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip51
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/blindtext/blindtext.sty
+Package: blindtext 2012/01/06 V2.0 blindtext-Package
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+\c@blindtext=\count283
+\c@Blindtext=\count284
+\c@blind@countparstart=\count285
+\blind@countxx=\count286
+\blindtext@numBlindtext=\count287
+\blind@countyy=\count288
+\c@blindlist=\count289
+\c@blindlistlevel=\count290
+\c@blindlist@level=\count291
+\blind@listitem=\count292
+\c@blind@listcount=\count293
+\c@blind@levelcount=\count294
+\blind@mathformula=\count295
+\blind@Mathformula=\count296
+\c@blind@randomcount=\count297
+\c@blind@randommax=\count298
+\c@blind@pangramcount=\count299
+\c@blind@pangrammax=\count300
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrextend.sty
+Package: scrextend 2024/10/24 v3.43 KOMA-Script package (extend other classes w
+ith features of KOMA-Script classes)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrkbase.sty
+Package: scrkbase 2024/10/24 v3.43 KOMA-Script package (KOMA-Script-dependent b
+asics and keyval usage)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrbase.sty
+Package: scrbase 2024/10/24 v3.43 KOMA-Script package (KOMA-Script-independent 
+basics and keyval usage)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrlfile.sty
+Package: scrlfile 2024/10/24 v3.43 KOMA-Script package (file load hooks)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+Package: scrlfile-hook 2024/10/24 v3.43 KOMA-Script package (using LaTeX hooks)
+
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrlogo.sty
+Package: scrlogo 2024/10/24 v3.43 KOMA-Script package (logo)
+)))
+Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line
+ 370.
+))
+
+LaTeX Warning: Command \@footnotemark  has changed.
+               Check if current package is valid.
+
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen146
+\lightrulewidth=\dimen147
+\cmidrulewidth=\dimen148
+\belowrulesep=\dimen149
+\belowbottomsep=\dimen150
+\aboverulesep=\dimen151
+\abovetopsep=\dimen152
+\cmidrulesep=\dimen153
+\cmidrulekern=\dimen154
+\defaultaddspace=\dimen155
+\@cmidla=\count301
+\@cmidlb=\count302
+\@aboverulesep=\dimen156
+\@belowrulesep=\dimen157
+\@thisruleclass=\count303
+\@lastruleclass=\count304
+\@thisrulewidth=\dimen158
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/fundus-calligra/calligra.sty
+Package: calligra 2012/04/10 v1.9 LaTeX package calligra
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box52
+\beforetitleunit=\skip52
+\aftertitleunit=\skip53
+\ttl@plus=\dimen159
+\ttl@minus=\dimen160
+\ttl@toksa=\toks20
+\titlewidth=\dimen161
+\titlewidthlast=\dimen162
+\titlewidthfirst=\dimen163
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/xargs/xargs.sty
+Package: xargs 2008/03/22 v1.1  extended macro definitions  (mpg)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks21
+\XKV@tempa@toks=\toks22
+)
+\XKV@depth=\count305
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\xargs@max=\count306
+\xargs@toksa=\toks23
+\xargs@toksb=\toks24
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen164
+\ar@mcellbox=\box53
+\extrarowheight=\dimen165
+\NC@list=\toks25
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box54
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip56
+
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks26
+\ex@=\dimen166
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen167
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count307
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count308
+\leftroot@=\count309
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count310
+\DOTSCASE@=\count311
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box55
+\strutbox@=\box56
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen168
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count312
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count313
+\dotsspace@=\muskip18
+\c@parentequation=\count314
+\dspbrk@lvl=\count315
+\tag@help=\toks27
+\row@=\count316
+\column@=\count317
+\maxfields@=\count318
+\andhelp@=\toks28
+\eqnshift@=\dimen169
+\alignsep@=\dimen170
+\tagshift@=\dimen171
+\tagwidth@=\dimen172
+\totwidth@=\dimen173
+\lineht@=\dimen174
+\@envbody=\toks29
+\multlinegap=\skip57
+\multlinetaggap=\skip58
+\mathdisplay@stack=\toks30
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen175
+\Gin@req@width=\dimen176
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count319
+\Gm@cntv=\count320
+\c@Gm@tempcnt=\count321
+\Gm@bindingoffset=\dimen177
+\Gm@wd@mp=\dimen178
+\Gm@odd@mp=\dimen179
+\Gm@even@mp=\dimen180
+\Gm@layoutwidth=\dimen181
+\Gm@layoutheight=\dimen182
+\Gm@layouthoffset=\dimen183
+\Gm@layoutvoffset=\dimen184
+\Gm@dimlist=\toks31
+)
+spanish to babel
+listings option activated
+(/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrtime.sty
+Package: scrtime 2024/10/24 v3.43 KOMA-Script package (time of LaTeX run)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaT
+eX and XeLaTeX
+\babel@savecnt=\count322
+\U@D=\dimen185
+\l@unhyphenated=\language90
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count323
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks32
+\es@quotdepth=\count324
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/es/babel-spanish.t
+ex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count325
+\lst@gtempboxa=\box57
+\lst@token=\toks33
+\lst@length=\count326
+\lst@currlwidth=\dimen186
+\lst@column=\count327
+\lst@pos=\count328
+\lst@lostspace=\dimen187
+\lst@width=\dimen188
+\lst@newlines=\count329
+\lst@lineno=\count330
+\lst@maxwidth=\dimen189
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count331
+\lst@skipnumbers=\count332
+\lst@framebox=\box58
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+)
+(./configuration.tex
+(/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count333
+\float@exts=\toks34
+\float@box=\box59
+\@float@everytoks=\toks35
+\@floatcapt=\box60
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/subfigure/subfigure.sty
+Package: subfigure 2002/03/15 v2.1.5 subfigure package
+\subfigtopskip=\skip59
+\subfigcapskip=\skip60
+\subfigcaptopadj=\dimen190
+\subfigbottomskip=\skip61
+\subfigcapmargin=\dimen191
+\subfiglabelskip=\skip62
+\c@subfigure=\count334
+\c@lofdepth=\count335
+\c@subtable=\count336
+\c@lotdepth=\count337
+
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/local/texlive/2025/texmf-dist/tex/latex/subfigure/subfigure.cfg)
+\subfig@top=\skip63
+\subfig@bottom=\skip64
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x
+\pgfutil@everybye=\toks36
+\pgfutil@tempdima=\dimen192
+\pgfutil@tempdimb=\dimen193
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box61
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks37
+\pgfkeys@temptoks=\toks38
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex
+\pgfkeys@tmptoks=\toks39
+))
+\pgf@x=\dimen194
+\pgf@y=\dimen195
+\pgf@xa=\dimen196
+\pgf@ya=\dimen197
+\pgf@xb=\dimen198
+\pgf@yb=\dimen199
+\pgf@xc=\dimen256
+\pgf@yc=\dimen257
+\pgf@xd=\dimen258
+\pgf@yd=\dimen259
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count338
+\c@pgf@countb=\count339
+\c@pgf@countc=\count340
+\c@pgf@countd=\count341
+\t@pgf@toka=\toks40
+\t@pgf@tokb=\toks41
+\t@pgf@tokc=\toks42
+\pgf@sys@id@count=\count342
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.d
+ef
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count343
+\pgfsyssoftpath@bigbuffer@items=\count344
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen260
+\pgfmath@count=\count345
+\pgfmath@box=\box62
+\pgfmath@toks=\toks43
+\pgfmath@stack@operand=\toks44
+\pgfmath@stack@operation=\toks45
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count346
+)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen261
+\pgf@picmaxx=\dimen262
+\pgf@picminy=\dimen263
+\pgf@picmaxy=\dimen264
+\pgf@pathminx=\dimen265
+\pgf@pathmaxx=\dimen266
+\pgf@pathminy=\dimen267
+\pgf@pathmaxy=\dimen268
+\pgf@xx=\dimen269
+\pgf@xy=\dimen270
+\pgf@yx=\dimen271
+\pgf@yy=\dimen272
+\pgf@zx=\dimen273
+\pgf@zy=\dimen274
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen275
+\pgf@path@lasty=\dimen276
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen277
+\pgf@shorten@start@additional=\dimen278
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box63
+\pgf@hbox=\box64
+\pgf@layerbox@main=\box65
+\pgf@picture@serial@count=\count347
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen279
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen280
+\pgf@pt@y=\dimen281
+\pgf@pt@temp=\dimen282
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen283
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen284
+\pgf@sys@shading@range@num=\count348
+\pgf@shadingcount=\count349
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box66
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box67
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen285
+\pgf@nodesepend=\dimen286
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen287
+\pgffor@skip=\dimen288
+\pgffor@stack=\toks46
+\pgffor@toks=\toks47
+))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count350
+\pgfplotmarksize=\dimen289
+)
+\tikz@lastx=\dimen290
+\tikz@lasty=\dimen291
+\tikz@lastxsaved=\dimen292
+\tikz@lastysaved=\dimen293
+\tikz@lastmovetox=\dimen294
+\tikz@lastmovetoy=\dimen295
+\tikzleveldistance=\dimen296
+\tikzsiblingdistance=\dimen297
+\tikz@figbox=\box68
+\tikz@figbox@bg=\box69
+\tikz@tempbox=\box70
+\tikz@tempbox@bg=\box71
+\tikztreelevel=\count351
+\tikznumberofchildren=\count352
+\tikznumberofcurrentchild=\count353
+\tikz@fig@count=\count354
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count355
+\pgfmatrixcurrentcolumn=\count356
+\pgf@matrix@numberofcolumns=\count357
+)
+\tikz@expandcount=\count358
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen298
+\TX@old@table=\dimen299
+\TX@old@col=\dimen300
+\TX@target=\dimen301
+\TX@delta=\dimen302
+\TX@cols=\count359
+\TX@ftn=\toks48
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2024/10/22 version 6.4.1 text color boxes
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks49
+\verbatim@line=\toks50
+\verbatim@in@stream=\read4
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box72
+\tcb@upperbox=\box73
+\tcb@lowerbox=\box74
+\tcb@phantombox=\box75
+\c@tcbbreakpart=\count360
+\c@tcblayer=\count361
+\c@tcolorbox@number=\count362
+\l__tcobox_tmpa_box=\box76
+\l__tcobox_tmpa_dim=\dimen303
+\tcb@temp=\box77
+\tcb@temp=\box78
+\tcb@temp=\box79
+\tcb@temp=\box80
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.4.1'
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcblistingscore.code.te
+x
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.4.1'
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.4.1'
+)
+\c@tcblisting=\count363
+))) (/usr/local/texlive/2025/texmf-dist/tex/latex/todonotes/todonotes.sty
+Package: todonotes 2024/01/05 v1.1.7 Todonotes source and documentation.
+Package: todonotes 2024/01/05
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count364
+\calc@Bcount=\count365
+\calc@Adimen=\dimen304
+\calc@Bdimen=\dimen305
+\calc@Askip=\skip65
+\calc@Bskip=\skip66
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count366
+\calc@Cskip=\skip67
+)
+\c@@todonotes@numberoftodonotes=\count367
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/siunitx/siunitx.sty
+Package: siunitx 2025-02-27 v3.4.6 A comprehensive (SI) units package
+\l__siunitx_number_uncert_offset_int=\count368
+\l__siunitx_number_exponent_fixed_int=\count369
+\l__siunitx_number_min_decimal_int=\count370
+\l__siunitx_number_min_integer_int=\count371
+\l__siunitx_number_round_precision_int=\count372
+\l__siunitx_number_lower_threshold_int=\count373
+\l__siunitx_number_upper_threshold_int=\count374
+\l__siunitx_number_group_first_int=\count375
+\l__siunitx_number_group_size_int=\count376
+\l__siunitx_number_group_minimum_int=\count377
+\l__siunitx_angle_tmp_dim=\dimen306
+\l__siunitx_angle_marker_box=\box81
+\l__siunitx_angle_unit_box=\box82
+\l__siunitx_compound_count_int=\count378
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations.sty
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
+ (CN)
+)
+\l__siunitx_table_tmp_box=\box83
+\l__siunitx_table_tmp_dim=\dimen307
+\l__siunitx_table_column_width_dim=\dimen308
+\l__siunitx_table_integer_box=\box84
+\l__siunitx_table_decimal_box=\box85
+\l__siunitx_table_uncert_box=\box86
+\l__siunitx_table_before_box=\box87
+\l__siunitx_table_after_box=\box88
+\l__siunitx_table_before_dim=\dimen309
+\l__siunitx_table_carry_dim=\dimen310
+\l__siunitx_unit_tmp_int=\count379
+\l__siunitx_unit_position_int=\count380
+\l__siunitx_unit_total_int=\count381
+
+
+Package siunitx Warning: Option "version-1-compatibility" has been removed in
+(siunitx)                this release.
+
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgfplots/pgfplots.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
+\t@pgfplots@toka=\toks51
+\t@pgfplots@tokb=\toks52
+\t@pgfplots@tokc=\toks53
+\pgfplots@tmpa=\dimen311
+\c@pgfplots@coordindex=\count382
+\c@pgfplots@scanlineindex=\count383
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric
+.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.c
+ode.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplot
+soldpgfsupp_loader.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.cod
+e.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks54
+\t@pgf@tokb=\toks55
+\t@pgf@tokc=\toks56
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplot
+soldpgfsupp_pgfutil-common-lists.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code
+.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+liststructure.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+liststructureext.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+array.code.tex
+\c@pgfplotsarray@tmp=\count384
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+matrix.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstable
+shared.code.tex
+\c@pgfplotstable@counta=\count385
+\t@pgfplotstable@a=\toks57
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+deque.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.co
+de.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.da
+ta.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb
+.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplot
+s.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count386
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots
+.surfshading.pgfsys-pdftex.def)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.
+code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.cod
+e.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.c
+ode.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.c
+ode.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandle
+r.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.
+code.tex)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.
+tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessin
+g.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.cod
+e.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.
+tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.te
+x)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduledecoration
+s.code.tex
+\pgfdecoratedcompleteddistance=\dimen312
+\pgfdecoratedremainingdistance=\dimen313
+\pgfdecoratedinputsegmentcompleteddistance=\dimen314
+\pgfdecoratedinputsegmentremainingdistance=\dimen315
+\pgf@decorate@distancetomove=\dimen316
+\pgf@decorate@repeatstate=\count387
+\pgfdecorationsegmentamplitude=\dimen317
+\pgfdecorationsegmentlength=\dimen318
+)
+\tikz@lib@dec@box=\box89
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.pathmorphing.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgfli
+brarydecorations.pathmorphing.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.pathreplacing.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgfli
+brarydecorations.pathreplacing.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplo
+ts.contourlua.code.tex)
+\pgfplots@numplots=\count388
+\pgfplots@xmin@reg=\dimen319
+\pgfplots@xmax@reg=\dimen320
+\pgfplots@ymin@reg=\dimen321
+\pgfplots@ymax@reg=\dimen322
+\pgfplots@zmin@reg=\dimen323
+\pgfplots@zmax@reg=\dimen324
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmar
+ks.code.tex
+File: pgflibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.st
+y
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip68
+\enit@outerparindent=\dimen325
+\enit@toks=\toks58
+\enit@inbox=\box90
+\enit@count@id=\count389
+\enitdp@description=\count390
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/base/glossaries.sty
+Package: glossaries 2025/03/03 v4.56 (NLCT)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/mfirstuc/mfirstuc.sty
+Package: mfirstuc 2022/10/14 v2.08 (NLCT)
+\@glsmfirst=\toks59
+\@glsmrest=\toks60
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/xfor/xfor.sty
+Package: xfor 2009/02/05 v1.05 (NLCT)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tracklang/tracklang.sty
+Package: tracklang 2025/03/04 v1.6.5 (NLCT) Track Languages
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/tracklang/tracklang.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/translator/translator.sty
+Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries-spanish/glossaries-spa
+nish.ldf
+File: glossaries-spanish.ldf 2014/11/23 v1.0
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries-spanish/glossaries-spa
+nish-utf8.ldf))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/datatool/datatool-base.sty
+Package: datatool-base 2025/03/05 v3.0.1 (NLCT)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/datatool/datatool-l3fp.def
+File: datatool-l3fp.def 2025/03/05 v3.0.1 (NLCT)
+)
+\@dtl@toks=\toks61
+\@dtl@tmpcount=\count391
+\dtl@tmplength=\skip69
+\l__datatool_measure_box=\box91
+\dtl@sortresult=\count392
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/datatool/datatool-utf8.ldf
+File: datatool-utf8.ldf 2025/03/05 v3.0.1 (NLCT)
+)
+\@dtl@datatype=\count393
+\l__datatool_tmpa_int=\count394
+\l__datatool_tmpb_int=\count395
+\l__datatool_tmpc_int=\count396
+\l__datatool_tmpd_int=\count397
+\l__datatool_count_int=\count398
+\l__datatool_tmp_datatype_int=\count399
+\l__datatool_tmpa_dim=\dimen326
+\l__datatool_tmpb_dim=\dimen327
+\c_datatool_unknown_int=\count400
+\l__datatool_year_int=\count401
+\l__datatool_month_int=\count402
+\l__datatool_day_int=\count403
+\l__datatool_hour_int=\count404
+\l__datatool_minute_int=\count405
+\l__datatool_second_int=\count406
+\l__datatool_tzhour_int=\count407
+\l__datatool_tzminute_int=\count408
+\l__datatool_julian_int=\count409
+\l__datatool_local_julian_int=\count410
+\l__datatool_prefix_int=\count411
+\l__datatool_suffix_int=\count412
+\@dtl@foreach@level=\count413
+
+
+Package tracklang Warning: No `datatool' support for dialect `spanish'  on inpu
+t line 9897.
+
+\dtl@codeA=\count414
+\dtl@codeB=\count415
+)
+\gls@level=\count416
+\@gls@tmpb=\toks62
+\gls@tmplen=\skip70
+\glskeylisttok=\toks63
+\glslabeltok=\toks64
+\glsshorttok=\toks65
+\glslongtok=\toks66
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/styles/glossary-hypern
+av.sty
+Package: glossary-hypernav 2025/03/03 v4.56 (NLCT)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/styles/glossary-list.s
+ty
+Package: glossary-list 2025/03/03 v4.56 (NLCT)
+\glslistdottedwidth=\skip71
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/styles/glossary-long.s
+ty
+Package: glossary-long 2025/03/03 v4.56 (NLCT)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip72
+\LTright=\skip73
+\LTpre=\skip74
+\LTpost=\skip75
+\LTchunksize=\count417
+\LTcapwidth=\dimen328
+\LT@head=\box92
+\LT@firsthead=\box93
+\LT@foot=\box94
+\LT@lastfoot=\box95
+\LT@gbox=\box96
+\LT@cols=\count418
+\LT@rows=\count419
+\c@LT@tables=\count420
+\c@LT@chunks=\count421
+\LT@p@ftn=\toks67
+)
+\glsdescwidth=\skip76
+\glspagelistwidth=\skip77
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/styles/glossary-super.
+sty
+Package: glossary-super 2025/03/03 v4.56 (NLCT)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/supertabular/supertabular.sty
+Package: supertabular 2024/07/20 v4.2c the supertabular environment
+\c@tracingst=\count422
+\ST@wd=\dimen329
+\ST@rightskip=\skip78
+\ST@leftskip=\skip79
+\ST@parfillskip=\skip80
+\ST@pageleft=\dimen330
+\ST@headht=\dimen331
+\ST@tailht=\dimen332
+\ST@pagesofar=\dimen333
+\ST@pboxht=\dimen334
+\ST@rowht=\dimen335
+\ST@prevht=\dimen336
+\ST@toadd=\dimen337
+\ST@dimen=\dimen338
+\ST@pbox=\box97
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/glossaries/styles/glossary-tree.s
+ty
+Package: glossary-tree 2025/03/03 v4.56 (NLCT)
+\glstreeindent=\skip81
+))) (./FrontBackMatter/glossary-entries.tex
+\glswrite=\write4
+\glo@main@file=\write5
+\openout5 = `thesisStructure.glo'.
+
+Package glossaries Info: Writing glossary file thesisStructure.glo on input lin
+e 2.
+\glo@acronym@file=\write6
+\openout6 = `thesisStructure.acn'.
+
+Package glossaries Info: Writing glossary file thesisStructure.acn on input lin
+e 2.
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count423
+\l__pdf_internal_box=\box98
+)
+(./thesisStructure.aux (./FrontBackMatter/TitlepageMC.aux)
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+
+(./FrontBackMatter/Titleback.aux) (./FrontBackMatter/Dedication.aux)
+(./FrontBackMatter/Foreword.aux) (./FrontBackMatter/Abstract.aux)
+(./FrontBackMatter/Resumen.aux) (./FrontBackMatter/Glossary.aux)
+(./FrontBackMatter/Contents.aux) (./Chapters/Chapter01.aux)
+(./Chapters/Chapter02.aux) (./Chapters/Chapter03.aux) (./Chapters/Chapter04.aux
+) (./Chapters/Chapter05.aux) (./Chapters/Chapter0A.aux)
+(./FrontBackMatter/Bibliography.aux) (./FrontBackMatter/Colophon.aux))
+\openout1 = `thesisStructure.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+Package hyperref Info: Link coloring ON on input line 9.
+
+(./thesisStructure.out) (./thesisStructure.out)
+\@outlinefile=\write7
+\openout7 = `thesisStructure.out'.
+
+
+(/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count424
+\scratchdimen=\dimen339
+\scratchbox=\box99
+\nofMPsegments=\count425
+\nofMParguments=\count426
+\everyMPshowfont=\toks68
+\MPscratchCnt=\count427
+\MPscratchDim=\dimen340
+\MPnumerator=\count428
+\makeMPintoPDFobject=\count429
+\everyMPtoPDFconversion=\toks69
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(85.35826pt, 443.57848pt, 85.35826pt)
+* v-part:(T,H,B)=(85.35826pt, 624.25346pt, 85.35826pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=443.57848pt
+* \textheight=624.25346pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=13.08827pt
+* \topmargin=-23.91173pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Info: Redefining \. on input line 9.
+LaTeX Info: Redefining \% on input line 9.
+\c@lstlisting=\count430
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations-basic-d
+ictionary-spanish.trsl
+File: translations-basic-dictionary-spanish.trsl (spanish translation file `tra
+nslations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' f
+or `spanish'. on input line 9.
+
+Package pgfplots notification 'compat/show suggested version=true': you might b
+enefit from \pgfplotsset{compat=1.18} (current compat level: 1.10).
+
+(./thesisStructure.glsdefs)
+LaTeX Info: Redefining \sptext on input line 9.
+LaTeX Info: Redefining \lsc on input line 9.
+LaTeX Info: Redefining \. on input line 9.
+LaTeX Info: Redefining \% on input line 9.
+LaTeX Info: Redefining \dotlessi on input line 9.
+Package scrbase Info: activating spanish \lstlistlistingname on input line 9.
+ (./precontent.tex
+\openout2 = `FrontBackMatter/TitlepageMC.aux'.
+
+
+(./FrontBackMatter/TitlepageMC.tex
+<sepLogo.jpg, id=295, 1204.5pt x 373.395pt>
+File: sepLogo.jpg Graphic file (type jpg)
+<use sepLogo.jpg>
+Package pdftex.def Info: sepLogo.jpg  used on input line 11.
+(pdftex.def)             Requested size: 170.71652pt x 52.91876pt.
+<tecnmLo.png, id=296, 480.8364pt x 217.7736pt>
+File: tecnmLo.png Graphic file (type png)
+<use tecnmLo.png>
+Package pdftex.def Info: tecnmLo.png  used on input line 12.
+(pdftex.def)             Requested size: 142.26378pt x 64.43205pt.
+<itm.jpg, id=298, 481.8pt x 361.35pt>
+File: itm.jpg Graphic file (type jpg)
+<use itm.jpg>
+Package pdftex.def Info: itm.jpg  used on input line 13.
+(pdftex.def)             Requested size: 85.35826pt x 64.01463pt.
+
+
+[1
+
+\openout4 = `thesisStructure.ist'.
+
+
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./sepLo
+go.jpg> <./tecnmLo.png> <./itm.jpg>])
+\openout2 = `FrontBackMatter/Titleback.aux'.
+
+ (./FrontBackMatter/Titleback.tex)
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.I}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.8 \include{FrontBackMatter/Titleback}
+                                        [1
+
+
+
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+\openout2 = `FrontBackMatter/Dedication.aux'.
+
+ (./FrontBackMatter/Dedication.tex
+
+[2
+
+
+
+
+
+]
+
+[3
+
+]
+
+[4])
+
+[5]
+\openout2 = `FrontBackMatter/Foreword.aux'.
+
+ (./FrontBackMatter/Foreword.tex)
+
+[6
+
+
+
+
+
+
+]
+\openout2 = `FrontBackMatter/Abstract.aux'.
+
+ (./FrontBackMatter/Abstract.tex)
+
+[7
+
+
+
+
+
+
+]
+\openout2 = `FrontBackMatter/Resumen.aux'.
+
+ (./FrontBackMatter/Resumen.tex)
+
+[8
+
+
+
+
+
+
+]
+\openout2 = `FrontBackMatter/Glossary.aux'.
+
+ (./FrontBackMatter/Glossary.tex (./thesisStructure.gls))
+
+[9
+
+
+
+
+
+
+
+])
+\openout2 = `FrontBackMatter/Contents.aux'.
+
+ (./FrontBackMatter/Contents.tex (./thesisStructure.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/bx/sc' undefined
+(Font)              using `OT1/cmr/bx/n' instead on input line 2.
+
+
+Package spanish Warning: Replacing `OT1/cmr/bx/sc' by 
+(spanish)                faked small caps on input line 2.
+
+
+Package spanish Warning: Replacing `OT1/cmr/bx/sc' by 
+(spanish)                faked small caps on input line 3.
+
+
+Package spanish Warning: Replacing `OT1/cmr/bx/sc' by 
+(spanish)                faked small caps on input line 4.
+
+
+Package spanish Warning: Replacing `OT1/cmr/bx/sc' by 
+(spanish)                faked small caps on input line 5.
+
+
+
+[10
+
+
+
+
+]
+
+[11])
+\tf@toc=\write8
+\openout8 = `thesisStructure.toc'.
+
+
+
+[12] (./thesisStructure.lof
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+[13
+
+]
+
+[14])
+\tf@lof=\write9
+\openout9 = `thesisStructure.lof'.
+
+
+
+[15] (./thesisStructure.lot
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+[16
+
+])
+\tf@lot=\write10
+\openout10 = `thesisStructure.lot'.
+
+)
+
+[17]
+\openout2 = `Chapters/Chapter01.aux'.
+
+ (./Chapters/Chapter01.tex
+Cap\'{\i }tulo 1.
+
+
+[1
+
+
+
+
+]
+
+[2]
+
+[3]
+<gt3x.jpeg, id=755, 401.5pt x 401.5pt>
+File: gt3x.jpeg Graphic file (type jpg)
+<use gt3x.jpeg>
+Package pdftex.def Info: gt3x.jpeg  used on input line 58.
+(pdftex.def)             Requested size: 133.07489pt x 133.07741pt.
+
+
+[4]
+Overfull \hbox (1.8112pt too wide) in paragraph at lines 71--72
+[]\OT1/cmr/m/n/10 Un es-tu-dio in-ves-tig^^So c^^Somo evo-lu-cio-na el de-te-ri
+o-ro cog-ni-ti-vo en adul-tos ma-yo-res mexicano-americanos
+ []
+
+
+
+[5
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.1}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.72 
+      <./gt3x.jpeg>]
+
+[6]
+
+[7]
+
+[8]
+<Metodology.png, id=821, 897.42172pt x 433.8969pt>
+File: Metodology.png Graphic file (type png)
+<use Metodology.png>
+Package pdftex.def Info: Metodology.png  used on input line 152.
+(pdftex.def)             Requested size: 377.0444pt x 182.29503pt.
+)
+
+[9
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.2}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.18 \include{Chapters/Chapter01}
+                                  %Introduction <./Metodology.png>]
+\openout2 = `Chapters/Chapter02.aux'.
+
+
+(./Chapters/Chapter02.tex
+Cap\'{\i }tulo 2.
+
+
+[10
+
+
+
+
+
+
+]
+<obesidadG.jpg, id=836, 2025.5675pt x 1452.42625pt>
+File: obesidadG.jpg Graphic file (type jpg)
+<use obesidadG.jpg>
+Package pdftex.def Info: obesidadG.jpg  used on input line 30.
+(pdftex.def)             Requested size: 227.62204pt x 163.20251pt.
+
+
+[11
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.36 
+      <./obesidadG.jpg>]
+
+[12]
+
+[13]
+
+[14]
+<biodig.png, id=903, 610.28pt x 262.9825pt>
+File: biodig.png Graphic file (type png)
+<use biodig.png>
+Package pdftex.def Info: biodig.png  used on input line 115.
+(pdftex.def)             Requested size: 270.30118pt x 116.4831pt.
+
+
+[15
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.2}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.150 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.2.1}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.150 
+       <./biodig.png>]
+
+[16]
+
+[17]
+Overfull \hbox (6.25307pt too wide) in paragraph at lines 250--275
+ [][] 
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+
+[18]
+
+[19
+pdfTeX warning (ext4): destination with the same identifier (name{table.2.3}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.291 
+      ]
+<watch.jpg, id=987, 664.4825pt x 524.96124pt>
+File: watch.jpg Graphic file (type jpg)
+<use watch.jpg>
+Package pdftex.def Info: watch.jpg  used on input line 306.
+(pdftex.def)             Requested size: 170.71652pt x 134.86862pt.
+
+
+[20
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.314 
+       <./watch.jpg>]
+<research.jpg, id=1003, 652.4375pt x 378.41376pt>
+File: research.jpg Graphic file (type jpg)
+<use research.jpg>
+Package pdftex.def Info: research.jpg  used on input line 327.
+(pdftex.def)             Requested size: 199.16928pt x 115.51707pt.
+
+
+[21
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.4}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.335 
+       <./research.jpg>]
+<healthkit.jpg, id=1023, 1027.84pt x 513.92pt>
+File: healthkit.jpg Graphic file (type jpg)
+<use healthkit.jpg>
+Package pdftex.def Info: healthkit.jpg  used on input line 350.
+(pdftex.def)             Requested size: 210.55022pt x 105.27585pt.
+
+
+[22
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.5}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.364 \end{itemize}
+                    <./healthkit.jpg>]
+<Firebase.png, id=1038, 1003.75pt x 421.575pt>
+File: Firebase.png Graphic file (type png)
+<use Firebase.png>
+Package pdftex.def Info: Firebase.png  used on input line 382.
+(pdftex.def)             Requested size: 221.78923pt x 93.15204pt.
+
+
+[23
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.6}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.404 A
+       simismo, es muy importante identificar la técnica adecuada para cada...
+ <./Firebase.png>]
+<clasificacion.png, id=1051, 487.8225pt x 406.51875pt>
+File: clasificacion.png Graphic file (type png)
+<use clasificacion.png>
+Package pdftex.def Info: clasificacion.png  used on input line 418.
+(pdftex.def)             Requested size: 221.78923pt x 184.82364pt.
+
+
+[24
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.7}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.424 
+       <./clasificacion.png>]
+
+[25]
+<ANN.png, id=1084, 1001.7425pt x 1205.50375pt>
+File: ANN.png Graphic file (type png)
+<use ANN.png>
+Package pdftex.def Info: ANN.png  used on input line 457.
+(pdftex.def)             Requested size: 155.25517pt x 186.83275pt.
+
+
+[26
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.8}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.468 L
+       as redes neuronales supervisadas se entrenan para producir las salida...
+ <./ANN.png>])
+
+[27]
+\openout2 = `Chapters/Chapter03.aux'.
+
+ (./Chapters/Chapter03.tex
+Cap\'{\i }tulo 3.
+File: Metodology.png Graphic file (type png)
+<use Metodology.png>
+Package pdftex.def Info: Metodology.png  used on input line 10.
+(pdftex.def)             Requested size: 443.57848pt x 214.46513pt.
+
+
+[28
+
+
+
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.1}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.18 
+     ]
+<LG.PNG, id=1113, 6775.3125pt x 6775.3125pt>
+File: LG.PNG Graphic file (type png)
+<use LG.PNG>
+Package pdftex.def Info: LG.PNG  used on input line 23.
+(pdftex.def)             Requested size: 142.26378pt x 142.25475pt.
+<login.png, id=1115, 983.675pt x 701.62125pt>
+File: login.png Graphic file (type png)
+<use login.png>
+Package pdftex.def Info: login.png  used on input line 38.
+(pdftex.def)             Requested size: 279.23958pt x 199.16928pt.
+
+
+[29
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.2}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.42 
+      <./LG.PNG>]
+<UID.png, id=1122, 968.61874pt x 601.24625pt>
+File: UID.png Graphic file (type png)
+<use UID.png>
+Package pdftex.def Info: UID.png  used on input line 49.
+(pdftex.def)             Requested size: 341.43306pt x 211.93474pt.
+
+
+[30
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.3}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.55 
+     
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.4}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.55 
+      <./login.png> <./UID.png>]
+<menu3.png, id=1130, 524.16518pt x 541.05586pt>
+File: menu3.png Graphic file (type png)
+<use menu3.png>
+Package pdftex.def Info: menu3.png  used on input line 59.
+(pdftex.def)             Requested size: 192.9543pt x 199.16928pt.
+<consent.png, id=1132, 333.245pt x 687.56876pt>
+File: consent.png Graphic file (type png)
+<use consent.png>
+Package pdftex.def Info: consent.png  used on input line 73.
+(pdftex.def)             Requested size: 110.32204pt x 227.62204pt.
+
+
+[31
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.5}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.77 
+      <./menu3.png>]
+<consee.png, id=1139, 960.00035pt x 447.18793pt>
+File: consee.png Graphic file (type png)
+<use consee.png>
+Package pdftex.def Info: consee.png  used on input line 97.
+(pdftex.def)             Requested size: 445.8975pt x 207.7052pt.
+
+Overfull \hbox (2.31903pt too wide) in paragraph at lines 97--98
+ [][] 
+ []
+
+
+
+[32
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.6}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.101 
+       <./consent.png>]
+<HistoriaClinica.png, id=1145, 340.27126pt x 702.625pt>
+File: HistoriaClinica.png Graphic file (type png)
+<use HistoriaClinica.png>
+Package pdftex.def Info: HistoriaClinica.png  used on input line 109.
+(pdftex.def)             Requested size: 96.4539pt x 199.16928pt.
+
+
+[33
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.7}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.115 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.8}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.115 
+       <./consee.png> <./HistoriaClinica.png>]
+<tests.png, id=1151, 341.275pt x 711.65875pt>
+File: tests.png Graphic file (type png)
+<use tests.png>
+Package pdftex.def Info: tests.png  used on input line 123.
+(pdftex.def)             Requested size: 95.50948pt x 199.16928pt.
+<activities.png, id=1152, 339.2675pt x 698.61pt>
+File: activities.png Graphic file (type png)
+<use activities.png>
+Package pdftex.def Info: activities.png  used on input line 138.
+(pdftex.def)             Requested size: 103.62915pt x 213.39566pt.
+
+
+[34
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.9}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.142 
+       <./tests.png>]
+<reloj.png, id=1160, 383.4325pt x 423.5825pt>
+File: reloj.png Graphic file (type png)
+<use reloj.png>
+Package pdftex.def Info: reloj.png  used on input line 163.
+(pdftex.def)             Requested size: 128.77979pt x 142.26378pt.
+
+
+[35
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.10})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.167 
+       <./activities.png>]
+<vistas.png, id=1167, 932.86449pt x 483.73828pt>
+File: vistas.png Graphic file (type png)
+<use vistas.png>
+Package pdftex.def Info: vistas.png  used on input line 181.
+(pdftex.def)             Requested size: 443.57848pt x 230.02165pt.
+
+
+[36
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.11})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.185 
+       <./reloj.png>]
+<apps.png, id=1173, 754.31813pt x 544.53438pt>
+File: apps.png Graphic file (type png)
+<use apps.png>
+Package pdftex.def Info: apps.png  used on input line 192.
+(pdftex.def)             Requested size: 227.62204pt x 164.3171pt.
+
+
+[37
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.12})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.198 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.13})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.198 
+       <./vistas.png> <./apps.png>]
+<HisC.png, id=1182, 783.06345pt x 538.84068pt>
+File: HisC.png Graphic file (type png)
+<use HisC.png>
+Package pdftex.def Info: HisC.png  used on input line 209.
+(pdftex.def)             Requested size: 443.57848pt x 305.24309pt.
+
+
+[38
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.14})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.215 
+       <./HisC.png>]
+<ipaq2.png, id=1188, 773.92586pt x 526.65724pt>
+File: ipaq2.png Graphic file (type png)
+<use ipaq2.png>
+Package pdftex.def Info: ipaq2.png  used on input line 220.
+(pdftex.def)             Requested size: 443.57848pt x 301.86122pt.
+<mmse2.png, id=1190, 644.61517pt x 529.98pt>
+File: mmse2.png Graphic file (type png)
+<use mmse2.png>
+Package pdftex.def Info: mmse2.png  used on input line 229.
+(pdftex.def)             Requested size: 399.21791pt x 328.22836pt.
+
+
+[39
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.15})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.233 
+       <./ipaq2.png>]
+
+[40
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.16})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.243 	\item \textbf
+                    {Subir y bajar escaleras: }En este ejercicio comienza a ...
+ <./mmse2.png>]
+<reloj2.png, id=1206, 327.2225pt x 383.4325pt>
+File: reloj2.png Graphic file (type png)
+<use reloj2.png>
+Package pdftex.def Info: reloj2.png  used on input line 254.
+(pdftex.def)             Requested size: 142.26378pt x 166.69818pt.
+<ir1.jpg, id=1212, 4300.065pt x 5733.42pt>
+File: ir1.jpg Graphic file (type jpg)
+<use ir1.jpg>
+Package pdftex.def Info: ir1.jpg  used on input line 265.
+(pdftex.def)             Requested size: 170.71652pt x 227.54805pt.
+
+
+[41
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.17})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.268 \end{figure}
+                   <./reloj2.png>]
+<ir2.jpg, id=1220, 4300.065pt x 5733.42pt>
+File: ir2.jpg Graphic file (type jpg)
+<use ir2.jpg>
+Package pdftex.def Info: ir2.jpg  used on input line 272.
+(pdftex.def)             Requested size: 170.71652pt x 227.54805pt.
+<ir3.jpg, id=1221, 4259.915pt x 4680.48625pt>
+File: ir3.jpg Graphic file (type jpg)
+<use ir3.jpg>
+Package pdftex.def Info: ir3.jpg  used on input line 279.
+(pdftex.def)             Requested size: 170.71652pt x 187.54466pt.
+
+
+[42
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.18})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.283 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.19})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.283 
+       <./ir1.jpg> <./ir2.jpg>]
+<ir4.jpg, id=1226, 4300.065pt x 5733.42pt>
+File: ir4.jpg Graphic file (type jpg)
+<use ir4.jpg>
+Package pdftex.def Info: ir4.jpg  used on input line 286.
+(pdftex.def)             Requested size: 142.26378pt x 189.66711pt.
+<Fire1.png, id=1228, 1095.09125pt x 603.25375pt>
+File: Fire1.png Graphic file (type png)
+<use Fire1.png>
+Package pdftex.def Info: Fire1.png  used on input line 299.
+(pdftex.def)             Requested size: 421.3982pt x 232.13835pt.
+
+
+[43
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.20})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.302 \end{figure}
+                  
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.21})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.302 \end{figure}
+                   <./ir3.jpg> <./ir4.jpg>]
+
+[44
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.22})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.318 	\item D
+              ivisión de los datos: el conjunto se divide en entrenamiento ...
+ <./Fire1.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 343--343
+[]|\OT1/cmr/m/n/10 1 ca-pa ocul-ta (8 neu-ro-nas),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 343--343
+\OT1/cmtt/m/n/10 max[]iter=5000\OT1/cmr/m/n/10 , ta-sa de apren-di-za-je
+ []
+
+)
+
+[45
+pdfTeX warning (ext4): destination with the same identifier (name{table.3.1}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.22 \include{Chapters/Chapter03}
+                                  %Desarrollo]
+\openout2 = `Chapters/Chapter04.aux'.
+
+ (./Chapters/Chapter04.tex
+Cap\'{\i }tulo 4.
+
+
+[46
+
+
+
+
+
+
+]
+
+[47
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.1}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.89 	
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.2}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.89 	
+      ]
+
+[48
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.3}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.144 E
+       l primer cálculo que se debe hacer es determinar la categoría de lo...
+
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.4}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.144 E
+       l primer cálculo que se debe hacer es determinar la categoría de lo...
+
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.5}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.144 E
+       l primer cálculo que se debe hacer es determinar la categoría de lo...
+]
+
+[49]
+
+[50
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.6}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.263 	\item \textbf
+                    {Atención y cálculo:} 5 puntos
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.7}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.263 	\item \textbf
+                    {Atención y cálculo:} 5 puntos]
+
+[51
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.8}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.323 
+      ]
+
+[52
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.9}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.393 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.10}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.393 
+      ]
+<matrizCor.png, id=1295, 1279.9017pt x 1055.8647pt>
+File: matrizCor.png Graphic file (type png)
+<use matrizCor.png>
+Package pdftex.def Info: matrizCor.png  used on input line 396.
+(pdftex.def)             Requested size: 354.86412pt x 292.7401pt.
+
+
+[53
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.11}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.407 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.1}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.407 
+       <./matrizCor.png>]
+
+[54
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.12}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.462 	\[
+         ]
+<ANN2.png, id=1308, 462.528pt x 346.896pt>
+File: ANN2.png Graphic file (type png)
+<use ANN2.png>
+Package pdftex.def Info: ANN2.png  used on input line 496.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<MLP2.png, id=1309, 462.528pt x 346.896pt>
+File: MLP2.png Graphic file (type png)
+<use MLP2.png>
+Package pdftex.def Info: MLP2.png  used on input line 503.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[55
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.2}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.507 
+       <./ANN2.png>]
+<ANN_KERAS2.png, id=1316, 462.528pt x 346.896pt>
+File: ANN_KERAS2.png Graphic file (type png)
+<use ANN_KERAS2.png>
+Package pdftex.def Info: ANN_KERAS2.png  used on input line 510.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<LR2.png, id=1317, 462.528pt x 346.896pt>
+File: LR2.png Graphic file (type png)
+<use LR2.png>
+Package pdftex.def Info: LR2.png  used on input line 517.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<RF2.png, id=1318, 462.528pt x 346.896pt>
+File: RF2.png Graphic file (type png)
+<use RF2.png>
+Package pdftex.def Info: RF2.png  used on input line 524.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[56
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.3}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.528 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.4}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.528 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.5}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.528 
+       <./MLP2.png> <./ANN_KERAS2.png> <./LR2.png>]
+<KNN2.png, id=1326, 462.528pt x 346.896pt>
+File: KNN2.png Graphic file (type png)
+<use KNN2.png>
+Package pdftex.def Info: KNN2.png  used on input line 531.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<General2.png, id=1327, 1084.05pt x 433.62pt>
+File: General2.png Graphic file (type png)
+<use General2.png>
+Package pdftex.def Info: General2.png  used on input line 538.
+(pdftex.def)             Requested size: 443.57848pt x 177.42805pt.
+
+
+[57
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.6}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.542 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.7}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.542 
+       <./RF2.png> <./KNN2.png>]
+<ANN3.png, id=1334, 462.528pt x 346.896pt>
+File: ANN3.png Graphic file (type png)
+<use ANN3.png>
+Package pdftex.def Info: ANN3.png  used on input line 567.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<MLP3.png, id=1335, 462.528pt x 346.896pt>
+File: MLP3.png Graphic file (type png)
+<use MLP3.png>
+Package pdftex.def Info: MLP3.png  used on input line 574.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[58
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.8}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.578 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.13}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.578 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.9}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.578 
+       <./General2.png> <./ANN3.png>]
+<ANN_KERAS3.png, id=1342, 462.528pt x 346.896pt>
+File: ANN_KERAS3.png Graphic file (type png)
+<use ANN_KERAS3.png>
+Package pdftex.def Info: ANN_KERAS3.png  used on input line 581.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<LR3.png, id=1343, 462.528pt x 346.896pt>
+File: LR3.png Graphic file (type png)
+<use LR3.png>
+Package pdftex.def Info: LR3.png  used on input line 588.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<RF3.png, id=1344, 462.528pt x 346.896pt>
+File: RF3.png Graphic file (type png)
+<use RF3.png>
+Package pdftex.def Info: RF3.png  used on input line 595.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[59
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.10})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.599 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.11})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.599 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.12})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.599 
+       <./MLP3.png> <./ANN_KERAS3.png> <./LR3.png>]
+<KNN3.png, id=1352, 462.528pt x 346.896pt>
+File: KNN3.png Graphic file (type png)
+<use KNN3.png>
+Package pdftex.def Info: KNN3.png  used on input line 602.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<General3.png, id=1353, 1084.05pt x 433.62pt>
+File: General3.png Graphic file (type png)
+<use General3.png>
+Package pdftex.def Info: General3.png  used on input line 609.
+(pdftex.def)             Requested size: 443.57848pt x 177.42805pt.
+
+
+[60
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.13})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.613 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.14})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.613 
+       <./RF3.png> <./KNN3.png>]
+<ANN4.png, id=1360, 462.528pt x 346.896pt>
+File: ANN4.png Graphic file (type png)
+<use ANN4.png>
+Package pdftex.def Info: ANN4.png  used on input line 640.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<MLP4.png, id=1361, 462.528pt x 346.896pt>
+File: MLP4.png Graphic file (type png)
+<use MLP4.png>
+Package pdftex.def Info: MLP4.png  used on input line 647.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[61
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.15})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.651 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.14}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.651 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.16})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.651 
+       <./General3.png> <./ANN4.png>]
+<ANN_KERAS4.png, id=1369, 462.528pt x 346.896pt>
+File: ANN_KERAS4.png Graphic file (type png)
+<use ANN_KERAS4.png>
+Package pdftex.def Info: ANN_KERAS4.png  used on input line 654.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<LR4.png, id=1370, 462.528pt x 346.896pt>
+File: LR4.png Graphic file (type png)
+<use LR4.png>
+Package pdftex.def Info: LR4.png  used on input line 661.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<RF4.png, id=1371, 462.528pt x 346.896pt>
+File: RF4.png Graphic file (type png)
+<use RF4.png>
+Package pdftex.def Info: RF4.png  used on input line 668.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[62
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.17})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.672 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.18})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.672 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.19})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.672 
+       <./MLP4.png> <./ANN_KERAS4.png> <./LR4.png>]
+<KNN4.png, id=1379, 462.528pt x 346.896pt>
+File: KNN4.png Graphic file (type png)
+<use KNN4.png>
+Package pdftex.def Info: KNN4.png  used on input line 675.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<General4.png, id=1380, 1084.05pt x 433.62pt>
+File: General4.png Graphic file (type png)
+<use General4.png>
+Package pdftex.def Info: General4.png  used on input line 682.
+(pdftex.def)             Requested size: 443.57848pt x 177.42805pt.
+
+
+[63
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.20})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.686 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.21})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.686 
+       <./RF4.png> <./KNN4.png>]
+<ANN5.png, id=1387, 462.528pt x 346.896pt>
+File: ANN5.png Graphic file (type png)
+<use ANN5.png>
+Package pdftex.def Info: ANN5.png  used on input line 713.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<MLP5.png, id=1388, 462.528pt x 346.896pt>
+File: MLP5.png Graphic file (type png)
+<use MLP5.png>
+Package pdftex.def Info: MLP5.png  used on input line 720.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[64
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.22})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.724 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.15}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.724 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.23})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.724 
+       <./General4.png> <./ANN5.png>]
+<ANN_KERAS5.png, id=1395, 462.528pt x 346.896pt>
+File: ANN_KERAS5.png Graphic file (type png)
+<use ANN_KERAS5.png>
+Package pdftex.def Info: ANN_KERAS5.png  used on input line 727.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<LR5.png, id=1396, 462.528pt x 346.896pt>
+File: LR5.png Graphic file (type png)
+<use LR5.png>
+Package pdftex.def Info: LR5.png  used on input line 734.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<RF5.png, id=1397, 462.528pt x 346.896pt>
+File: RF5.png Graphic file (type png)
+<use RF5.png>
+Package pdftex.def Info: RF5.png  used on input line 741.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[65
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.24})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.745 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.25})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.745 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.26})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.745 
+       <./MLP5.png> <./ANN_KERAS5.png> <./LR5.png>]
+<KNN5.png, id=1405, 462.528pt x 346.896pt>
+File: KNN5.png Graphic file (type png)
+<use KNN5.png>
+Package pdftex.def Info: KNN5.png  used on input line 748.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<General5.png, id=1406, 1084.05pt x 433.62pt>
+File: General5.png Graphic file (type png)
+<use General5.png>
+Package pdftex.def Info: General5.png  used on input line 755.
+(pdftex.def)             Requested size: 443.57848pt x 177.42805pt.
+
+
+[66
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.27})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.759 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.28})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.759 
+       <./RF5.png> <./KNN5.png>]
+<ANN6.png, id=1413, 462.528pt x 346.896pt>
+File: ANN6.png Graphic file (type png)
+<use ANN6.png>
+Package pdftex.def Info: ANN6.png  used on input line 784.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<MLP6.png, id=1414, 462.528pt x 346.896pt>
+File: MLP6.png Graphic file (type png)
+<use MLP6.png>
+Package pdftex.def Info: MLP6.png  used on input line 791.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[67
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.29})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.795 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.16}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.795 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.30})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.795 
+       <./General5.png> <./ANN6.png>]
+<ANN_KERAS6.png, id=1422, 462.528pt x 346.896pt>
+File: ANN_KERAS6.png Graphic file (type png)
+<use ANN_KERAS6.png>
+Package pdftex.def Info: ANN_KERAS6.png  used on input line 798.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<LR6.png, id=1423, 462.528pt x 346.896pt>
+File: LR6.png Graphic file (type png)
+<use LR6.png>
+Package pdftex.def Info: LR6.png  used on input line 805.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<RF6.png, id=1424, 462.528pt x 346.896pt>
+File: RF6.png Graphic file (type png)
+<use RF6.png>
+Package pdftex.def Info: RF6.png  used on input line 812.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+
+
+[68
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.31})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.816 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.32})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.816 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.33})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.816 
+       <./MLP6.png> <./ANN_KERAS6.png> <./LR6.png>]
+<KNN6.png, id=1432, 462.528pt x 346.896pt>
+File: KNN6.png Graphic file (type png)
+<use KNN6.png>
+Package pdftex.def Info: KNN6.png  used on input line 819.
+(pdftex.def)             Requested size: 221.78923pt x 166.34409pt.
+<General6.png, id=1433, 1084.05pt x 433.62pt>
+File: General6.png Graphic file (type png)
+<use General6.png>
+Package pdftex.def Info: General6.png  used on input line 826.
+(pdftex.def)             Requested size: 443.57848pt x 177.42805pt.
+
+
+[69
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.34})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.830 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.35})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.830 
+       <./RF6.png> <./KNN6.png>])
+
+[70
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.36})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.24 \include{Chapters/Chapter04}
+                                  %Resultados
+pdfTeX warning (ext4): destination with the same identifier (name{table.4.17}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.24 \include{Chapters/Chapter04}
+                                  %Resultados <./General6.png>]
+\openout2 = `Chapters/Chapter05.aux'.
+
+
+(./Chapters/Chapter05.tex
+Cap\'{\i }tulo 5.
+
+
+[71
+
+
+
+
+
+
+])
+
+[72]
+\openout2 = `Chapters/Chapter0A.aux'.
+
+ (./Chapters/Chapter0A.tex
+Ap\'{e}ndice A.
+<IPAQ.png, id=1457, 966.61125pt x 1293.83376pt>
+File: IPAQ.png Graphic file (type png)
+<use IPAQ.png>
+Package pdftex.def Info: IPAQ.png  used on input line 11.
+(pdftex.def)             Requested size: 399.21791pt x 534.3645pt.
+
+
+[73
+
+
+
+
+]
+
+[74
+pdfTeX warning (ext4): destination with the same identifier (name{table.Alph1.1
+}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.15 \newpage
+              <./IPAQ.png>]
+<ipaqcal.png, id=1467, 972.63374pt x 605.26125pt>
+File: ipaqcal.png Graphic file (type png)
+<use ipaqcal.png>
+Package pdftex.def Info: ipaqcal.png  used on input line 35.
+(pdftex.def)             Requested size: 439.14513pt x 273.27011pt.
+<minimental.jpg, id=1468, 498.9039pt x 611.886pt>
+File: minimental.jpg Graphic file (type jpg)
+<use minimental.jpg>
+Package pdftex.def Info: minimental.jpg  used on input line 46.
+(pdftex.def)             Requested size: 439.14513pt x 538.62006pt.
+
+
+[75
+pdfTeX warning (ext4): destination with the same identifier (name{table.Alph1.2
+}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.50 
+      <./ipaqcal.png>]
+<his1.jpg, id=1476, 474.8139pt x 684.6378pt>
+File: his1.jpg Graphic file (type jpg)
+<use his1.jpg>
+Package pdftex.def Info: his1.jpg  used on input line 56.
+(pdftex.def)             Requested size: 377.0444pt x 543.65765pt.
+
+
+[76
+pdfTeX warning (ext4): destination with the same identifier (name{table.Alph1.3
+}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.60 
+      <./minimental.jpg>]
+<his2.jpg, id=1481, 480.1137pt x 661.9932pt>
+File: his2.jpg Graphic file (type jpg)
+<use his2.jpg>
+Package pdftex.def Info: his2.jpg  used on input line 63.
+(pdftex.def)             Requested size: 377.0444pt x 519.89813pt.
+
+
+[77
+pdfTeX warning (ext4): destination with the same identifier (name{table.Alph1.4
+}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.67 
+      <./his1.jpg>]
+
+[78
+pdfTeX warning (ext4): destination with the same identifier (name{table.Alph1.5
+}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.71 
+      <./his2.jpg>])
+
+[79]
+\openout2 = `FrontBackMatter/Bibliography.aux'.
+
+ (./FrontBackMatter/Bibliography.tex (./thesisStructure.bbl
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--91
+\OT1/cmr/m/n/10 es-[]revista-[]clinica-[]e-[]investigacion-[]arteriosclerosis-[
+]15-[]articulo-[]sedentarismo-[]enfermedad-[]del-[]siglo[]
+ []
+
+
+
+[80
+
+
+
+
+
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 117--126
+\OT1/cmr/m/n/10 S0034-[]98872017000400006 & lng = es & nrm = iso & tlng = eshtt
+p : / / www . scielo . cl / scielo . php ? script =
+ []
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+LaTeX Font Info:    Trying to load font information for OMS+cmr on input line 2
+00.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/omscmr.fd
+File: omscmr.fd 2024/11/19 v2.5n Standard LaTeX font definitions
+)
+LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <10> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 200.
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+
+[81]
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en-US'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en-US'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es-ES'. Using the pattern for
+** the default language instead.
+
+
+[82]
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+Underfull \hbox (badness 3977) in paragraph at lines 388--392
+[]\OT1/cmr/m/n/10 ``Active in men-tal health-ca-re? He-re's what you need to
+ []
+
+
+Underfull \hbox (badness 1406) in paragraph at lines 388--392
+\OT1/cmr/m/n/10 know about bio-mar-kers.'' [On-li-ne]. Avai-la-ble: [][]$https 
+: / / intelliprove . com / article /
+ []
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es-ES'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es-es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+
+[83]
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `Español'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `Español'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `spa'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+Missing character: There is no � in font cmr10!
+Missing character: There is no � in font cmr10!
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+Underfull \hbox (badness 1028) in paragraph at lines 512--518
+[]\OT1/cmr/m/n/10 P. Ar-man-do Or-tiz and P. Pa-tri-cio Bur-di-les, ``Con-sen-t
+i-mien-to in-for-ma-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 512--518
+\OT1/cmr/m/n/10 es / es-[]revista-[]revista-[]medica-[]clinica-[]las-[]condes-[
+]202-[]articulo-[]consentimiento-[]informado[]
+ []
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+
+[84]
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es-MX'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+Underfull \hbox (badness 6445) in paragraph at lines 612--616
+[]\OT1/cmr/m/n/10 B. An-ge-la, ``Re-search kit de ap-ple al ser-vi-cio de
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 612--616
+\OT1/cmr/m/n/10 la in-ves-ti-ga-ci^^Son biom^^Sedi-ca.'' [On-li-ne]. Avai-la-bl
+e: [][]$https : / / blogthinkbig . com /
+ []
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en-US'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+Underfull \hbox (badness 10000) in paragraph at lines 674--677
+[]\OT1/cmr/m/n/10 ``Classifier,'' May 2019. [On-li-ne]. Avai-la-ble: [][]$https
+ : / / deepai . org /
+ []
+
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+
+
+[85]
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es-ES'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `en-US'. Using the pattern for
+** the default language instead.
+** WARNING: IEEEtran.bst: No hyphenation pattern has been
+** loaded for the language `es'. Using the pattern for
+** the default language instead.
+))
+
+[86]
+\openout2 = `FrontBackMatter/Colophon.aux'.
+
+ (./FrontBackMatter/Colophon.tex)
+
+[87
+
+
+
+
+
+] (./thesisStructure.aux (./FrontBackMatter/TitlepageMC.aux)
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+
+(./FrontBackMatter/Titleback.aux) (./FrontBackMatter/Dedication.aux)
+(./FrontBackMatter/Foreword.aux) (./FrontBackMatter/Abstract.aux)
+(./FrontBackMatter/Resumen.aux) (./FrontBackMatter/Glossary.aux)
+(./FrontBackMatter/Contents.aux) (./Chapters/Chapter01.aux)
+(./Chapters/Chapter02.aux) (./Chapters/Chapter03.aux) (./Chapters/Chapter04.aux
+) (./Chapters/Chapter05.aux) (./Chapters/Chapter0A.aux)
+(./FrontBackMatter/Bibliography.aux) (./FrontBackMatter/Colophon.aux))
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+Package rerunfilecheck Info: File `thesisStructure.out' has not changed.
+(rerunfilecheck)             Checksum: 3C773F668DC5F93D3B88FDC614484283;12057.
+ ) 
+Here is how much of TeX's memory you used:
+ 51010 strings out of 473190
+ 1186740 string characters out of 5715801
+ 1717944 words of memory out of 5000000
+ 73026 multiletter control sequences out of 15000+600000
+ 566755 words of font info for 63 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 123i,14n,121p,2436b,1343s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{glo:ANN} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:MLP} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:IMC} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:ENT} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:DCL} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:DCS} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:MET} has been referenced but does not exist, re
+placed by a fixed one
+
+
+pdfTeX warning (dest): name{glo:SF-36} has been referenced but does not exist, 
+replaced by a fixed one
+
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><
+/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></
+usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb></us
+r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/
+local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb></usr
+/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr
+/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/
+local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/lo
+cal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/loca
+l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/
+texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texliv
+e/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive
+/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/
+2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb>
+Output written on thesisStructure.pdf (105 pages, 37542038 bytes).
+PDF statistics:
+ 1848 PDF objects out of 2073 (max. 8388607)
+ 1565 compressed objects within 16 object streams
+ 413 named destinations out of 1000 (max. 500000)
+ 964 words of extra memory for PDF output out of 10000 (max. 10000000)
+

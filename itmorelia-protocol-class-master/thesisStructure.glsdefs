@@ -1,0 +1,56 @@
+\glsdefs@newdocentry{mmse}%
+{%
+name={\acronymfont {\glsentryshort {mmse}}},%
+sort={MMSE},%
+type={acronym},%
+first={MMSE},%
+firstplural={MMSEs},%
+text={MMSE},%
+plural={MMSEs},%
+description={Mini-Mental State Examination},%
+descriptionplural={Mini-Mental State Examination},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Mini-Mental State Examination},%
+longplural={Mini-Mental State Examinations},%
+short={MMSE},%
+shortplural={MMSEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ipaq}%
+{%
+name={\acronymfont {\glsentryshort {ipaq}}},%
+sort={IPAQ},%
+type={acronym},%
+first={IPAQ},%
+firstplural={IPAQs},%
+text={IPAQ},%
+plural={IPAQs},%
+description={International Physical Activity Questionnaire},%
+descriptionplural={International Physical Activity Questionnaire},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={International Physical Activity Questionnaire},%
+longplural={International Physical Activity Questionnaires},%
+short={IPAQ},%
+shortplural={IPAQs},%
+counter={page},%
+parent={},%
+%
+}%
+
